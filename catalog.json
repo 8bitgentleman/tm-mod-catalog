@@ -3973,7 +3973,7 @@
       "kind": "framework",
       "status": "stable",
       "author": "8bitgentleman",
-      "version": "2.21.0",
+      "version": "2.22.0",
       "description": "Loads custom maps. Every map pack needs it.",
       "thumb": null,
       "video": null,
@@ -3981,23 +3981,23 @@
         "TrickyMaddnessLevelHook.cfg"
       ],
       "requires": {},
-      "tested_tm_build": "26514993",
+      "tested_tm_build": "27451643",
       "builds": {
         "any": {
           "source": "custom-maps",
           "path": "_INSTALL THIS FIRST CHECK FOR NEW VERSIONS - Tricky Madness Level Hook",
-          "file": "Tricky Madness Level Hook v2.21.0 - Tricky Madness Mod.zip",
-          "size": 126002,
-          "sha256": "51780a99ba8852911a4cbccd4bd0b3ba01d1ade398418bc2aa88b2fd74820a9b",
+          "file": "Tricky Madness Level Hook v2.22.0 - Tricky Madness Mod.zip",
+          "size": 132508,
+          "sha256": "b56d841ed8c0b9088caa8222fa979380ce5ba0b2e1ea8e607aa07bab1241e1d5",
           "files": {
             "BepInEx/plugins/TrickyMaddnessLevelHook.dll": {
-              "member": "Tricky Madness Level Hook v2.21.0 - Tricky Madness Mod/BepInEx/plugins/TrickyMaddnessLevelHook.dll",
-              "sha256": "cbbdac723cb7b31d39204cc661aa6fdc604db81a6dbfc6a056112eb1aaa8dee0",
-              "size": 274432,
+              "member": "Tricky Madness Level Hook v2.22.0 - Tricky Madness Mod/BepInEx/plugins/TrickyMaddnessLevelHook.dll",
+              "sha256": "3ccaf9597fb7116645f066c9eab97aea07d27579a0e284acd09caaf30e0cad44",
+              "size": 288256,
               "exec": true
             },
             "BepInEx/plugins/TrickyMaddnessLevelMaker.dll": {
-              "member": "Tricky Madness Level Hook v2.21.0 - Tricky Madness Mod/BepInEx/plugins/TrickyMaddnessLevelMaker.dll",
+              "member": "Tricky Madness Level Hook v2.22.0 - Tricky Madness Mod/BepInEx/plugins/TrickyMaddnessLevelMaker.dll",
               "sha256": "a608245c33c9183f0c68325ea9a2d8b15e916d0ef5a43c02af417c47e0eeb5d5",
               "size": 14848
             }
@@ -4398,49 +4398,6 @@
               "member": "CharacterHook v1.10.2 - Tricky Madness Mod/BepInEx/plugins/characters/ssxtrickyzz_mmm/portrait.png",
               "sha256": "50f70f18434f2e6357c44f694d87c1a7dbefe0f0aec07df59b70808034584ec7",
               "size": 53579
-            }
-          }
-        }
-      }
-    },
-    {
-      "id": "couch-coop",
-      "name": "Couch Co-op",
-      "kind": "plugin",
-      "status": "beta",
-      "author": "8bitgentleman",
-      "version": "0.5.1",
-      "description": "Local split-screen multiplayer.",
-      "thumb": "thumbs/couch-coop.png",
-      "video": null,
-      "config": [
-        "com.mtvogel.trickymadness.couchcoop.cfg"
-      ],
-      "requires": {},
-      "tested_tm_build": "26370662",
-      "builds": {
-        "any": {
-          "source": "couch-coop",
-          "path": "",
-          "file": "Couch Co-op v0.5.1 - Tricky Madness Mod.zip",
-          "size": 1570599,
-          "sha256": "092143d87ecf73127ceb207e23458f332250678a9924db7bba9cb9596c86bb41",
-          "files": {
-            "BepInEx/plugins/CouchCoop.dll": {
-              "member": "Couch Co-op v0.5.1 - Tricky Madness Mod/plugins/CouchCoop.dll",
-              "sha256": "3db4010a352f538989d84decd086ed5b3dbb31452b0a6844d051331e0806910b",
-              "size": 120320,
-              "exec": true
-            },
-            "BepInEx/plugins/bg_coop_race.png": {
-              "member": "Couch Co-op v0.5.1 - Tricky Madness Mod/plugins/bg_coop_race.png",
-              "sha256": "e5262466d2800291b377763cc815d2ab4305d5b29bf4414b5433aeeb18132759",
-              "size": 1507687
-            },
-            "BepInEx/plugins/coop_frame.png": {
-              "member": "Couch Co-op v0.5.1 - Tricky Madness Mod/plugins/coop_frame.png",
-              "sha256": "853779a9aa079e176684e56a13441d7c70f671df827a1f892c5218887d3cc3a7",
-              "size": 37068
             }
           }
         }
@@ -10288,7 +10245,50 @@
           }
         }
       }
+    },
+    {
+      "id": "couch-coop",
+      "name": "Couch Co-op",
+      "kind": "plugin",
+      "status": "beta",
+      "author": "8bitgentleman",
+      "version": "0.5.1",
+      "description": "Local split-screen multiplayer.",
+      "thumb": "thumbs/couch-coop.png",
+      "video": null,
+      "config": [
+        "com.mtvogel.trickymadness.couchcoop.cfg"
+      ],
+      "requires": {},
+      "tested_tm_build": "26370662",
+      "builds": {
+        "any": {
+          "source": "couch-coop",
+          "path": "",
+          "file": "Couch Co-op v0.5.1 - Tricky Madness Mod.zip",
+          "size": 1570599,
+          "sha256": "092143d87ecf73127ceb207e23458f332250678a9924db7bba9cb9596c86bb41",
+          "files": {
+            "BepInEx/plugins/CouchCoop.dll": {
+              "member": "Couch Co-op v0.5.1 - Tricky Madness Mod/plugins/CouchCoop.dll",
+              "sha256": "3db4010a352f538989d84decd086ed5b3dbb31452b0a6844d051331e0806910b",
+              "size": 120320,
+              "exec": true
+            },
+            "BepInEx/plugins/bg_coop_race.png": {
+              "member": "Couch Co-op v0.5.1 - Tricky Madness Mod/plugins/bg_coop_race.png",
+              "sha256": "e5262466d2800291b377763cc815d2ab4305d5b29bf4414b5433aeeb18132759",
+              "size": 1507687
+            },
+            "BepInEx/plugins/coop_frame.png": {
+              "member": "Couch Co-op v0.5.1 - Tricky Madness Mod/plugins/coop_frame.png",
+              "sha256": "853779a9aa079e176684e56a13441d7c70f671df827a1f892c5218887d3cc3a7",
+              "size": 37068
+            }
+          }
+        }
+      }
     }
   ],
-  "updated": "2026-11-17T04:24:37+00:00"
+  "updated": "2026-12-17T19:45:03+00:00"
 }
