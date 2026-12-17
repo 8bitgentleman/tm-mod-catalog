@@ -29,6 +29,10 @@
     "menu-atmosphere": {
       "mega_path": "/Tricky Madness Mods/MOD - Menu Atmosphere",
       "link": "https://mega.nz/folder/LIwS0Z5K#kS2xtE8g1tsQ7mj8N7Nwww"
+    },
+    "fluffy-snow": {
+      "mega_path": "/Tricky Madness Mods/MOD - Fluffy Snow",
+      "link": null
     }
   },
   "entries": [
@@ -10252,6 +10256,49 @@
       }
     },
     {
+      "id": "fluffy-snow",
+      "name": "Fluffy Snow",
+      "kind": "plugin",
+      "status": "stable",
+      "author": "8bitgentleman",
+      "version": "1.0.0",
+      "description": "Deep, soft snow that every rider leaves real trails in.",
+      "thumb": null,
+      "video": null,
+      "config": [
+        "FluffySnow.cfg"
+      ],
+      "requires": {},
+      "tested_tm_build": "27451643",
+      "builds": {
+        "any": {
+          "source": "fluffy-snow",
+          "path": "",
+          "file": "Fluffy Snow v1.0.0 - Tricky Madness Mod.zip",
+          "size": 270525,
+          "sha256": "fec0abc8f3a16235d2ca9315687a6636af698fea2b0002edeba177072ff8cc89",
+          "files": {
+            "BepInEx/plugins/FluffySnow/FluffySnow.dll": {
+              "member": "Fluffy Snow v1.0.0 - Tricky Madness Mod/BepInEx/plugins/FluffySnow/FluffySnow.dll",
+              "sha256": "864f9d4cf94ce65ca80bd4f7fad8aa79cca97bf0248f3d6bd1d0741d3ba58260",
+              "size": 43520,
+              "exec": true
+            },
+            "BepInEx/plugins/FluffySnow/fluffysnow.mac": {
+              "member": "Fluffy Snow v1.0.0 - Tricky Madness Mod/BepInEx/plugins/FluffySnow/fluffysnow.mac",
+              "sha256": "b86746e053477cb1db87943debfe86fe23e1a38963673c63640ce5127da9dc85",
+              "size": 170983
+            },
+            "BepInEx/plugins/FluffySnow/fluffysnow.windows": {
+              "member": "Fluffy Snow v1.0.0 - Tricky Madness Mod/BepInEx/plugins/FluffySnow/fluffysnow.windows",
+              "sha256": "59aa461510d75689f3f4fb55e5c7d6cfbc7a0c047135a38f504fd7818593c0f8",
+              "size": 74933
+            }
+          }
+        }
+      }
+    },
+    {
       "id": "couch-coop",
       "name": "Couch Co-op",
       "kind": "plugin",
@@ -10295,5 +10342,5 @@
       }
     }
   ],
-  "updated": "2026-12-17T19:45:22+00:00"
+  "updated": "2026-12-17T19:57:55+00:00"
 }
