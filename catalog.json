@@ -10133,7 +10133,7 @@
       "kind": "plugin",
       "status": "beta",
       "author": "8bitgentleman",
-      "version": "1.7.0",
+      "version": "1.7.1",
       "description": "Auto-builds circuits that mix courses from every game you have installed, with points carried across races. Pick which games, how they're mixed, and an optional mirror mode on the in-game settings page.",
       "thumb": "thumbs/tricky-circuit.png",
       "video": null,
@@ -10141,35 +10141,20 @@
         "TrickyCircuit.cfg"
       ],
       "requires": {},
-      "tested_tm_build": "26370662",
+      "tested_tm_build": "27451643",
       "builds": {
         "any": {
           "source": "tricky-circuit",
           "path": "",
-          "file": "Tricky Circuit v1.7.0 - Tricky Madness Mod.zip",
-          "size": 2907270,
-          "sha256": "49a0019f4ed5bce5647af5d6d69f355fe87ae102d6c3b7bf922e61b7691c3392",
+          "file": "Tricky Circuit v1.7.1 - Tricky Madness Mod.zip",
+          "size": 40912,
+          "sha256": "9585cac9de9cbef2f3580acb146a3b92d77617215e90af77e4fdbdb22c47a106",
           "files": {
             "BepInEx/plugins/TrickyCircuit.dll": {
-              "member": "Tricky Circuit v1.7.0 - Tricky Madness Mod/plugins/TrickyCircuit.dll",
-              "sha256": "b815883d4a8713237e19990ab587b5db9f23552ce8fa2bdae452b0a151299ab2",
-              "size": 74240,
+              "member": "Tricky Circuit v1.7.1 - Tricky Madness Mod/plugins/TrickyCircuit.dll",
+              "sha256": "f2c4d221be8b6e0430a804d67f4aa94df70282d628d777ed71f738d0f7771dbe",
+              "size": 70656,
               "exec": true
-            },
-            "BepInEx/plugins/bg_circuit_race.png": {
-              "member": "Tricky Circuit v1.7.0 - Tricky Madness Mod/plugins/bg_circuit_race.png",
-              "sha256": "04533c0521eaf2400935780a1ea7ab44044c51c1d8f9372019b62a7509a06527",
-              "size": 1677599
-            },
-            "BepInEx/plugins/bg_single_race.png": {
-              "member": "Tricky Circuit v1.7.0 - Tricky Madness Mod/plugins/bg_single_race.png",
-              "sha256": "ac0061037b8a75e1325cd6b3d011f2ce204d4d833adac15f78c94fe4bdb6059e",
-              "size": 1186086
-            },
-            "BepInEx/plugins/frame.png": {
-              "member": "Tricky Circuit v1.7.0 - Tricky Madness Mod/plugins/frame.png",
-              "sha256": "25b3ecd3c31b088400f8a7d6d7864c548ddb76204ac44df77338431802ce235f",
-              "size": 7791
             }
           }
         }
@@ -10290,5 +10275,5 @@
       }
     }
   ],
-  "updated": "2026-12-17T19:45:03+00:00"
+  "updated": "2026-12-17T19:45:09+00:00"
 }
