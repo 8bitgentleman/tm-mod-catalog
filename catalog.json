@@ -10199,7 +10199,7 @@
       "kind": "plugin",
       "status": "beta",
       "author": "8bitgentleman",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "Snow, wind and a frozen room behind the main menu.",
       "thumb": "thumbs/menu-atmosphere.png",
       "video": null,
@@ -10207,25 +10207,45 @@
         "MenuAtmosphere.cfg"
       ],
       "requires": {},
-      "tested_tm_build": "26061059",
+      "tested_tm_build": "27451643",
       "builds": {
         "any": {
           "source": "menu-atmosphere",
           "path": "",
-          "file": "Menu Atmosphere Mod v1.0.0 - Tricky Madness Mod.zip",
-          "size": 337653,
-          "sha256": "48c3ba18558e09c25e488ac50b1730d6e7289d49fea44a094dbb0789ba0e8d0d",
+          "file": "Menu Atmosphere Mod v1.1.0 - Tricky Madness Mod.zip",
+          "size": 4714434,
+          "sha256": "3a64995d38a2db74e4a861834ac098fc4d14fe14aea4c70037831b3f3586d4bb",
           "files": {
             "BepInEx/plugins/MenuAtmosphere/MenuAtmosphere.dll": {
-              "member": "Menu Atmosphere Mod v1.0.0 - Tricky Madness Mod/BepInEx/plugins/MenuAtmosphere/MenuAtmosphere.dll",
-              "sha256": "dfef21516334223aec2db9ca645d6051c4a7faccfee2319f2a4e8978c04c805b",
-              "size": 54784,
+              "member": "Menu Atmosphere Mod v1.1.0 - Tricky Madness Mod/BepInEx/plugins/MenuAtmosphere/MenuAtmosphere.dll",
+              "sha256": "09d2aab2ec896e5ca3576f362936b23bc5038ef851a1eae66e1bb83e0291fa6e",
+              "size": 59904,
               "exec": true
             },
+            "BepInEx/plugins/MenuAtmosphere/bg_circuit_race.png": {
+              "member": "Menu Atmosphere Mod v1.1.0 - Tricky Madness Mod/BepInEx/plugins/MenuAtmosphere/bg_circuit_race.png",
+              "sha256": "04533c0521eaf2400935780a1ea7ab44044c51c1d8f9372019b62a7509a06527",
+              "size": 1677599
+            },
+            "BepInEx/plugins/MenuAtmosphere/bg_coop_race.png": {
+              "member": "Menu Atmosphere Mod v1.1.0 - Tricky Madness Mod/BepInEx/plugins/MenuAtmosphere/bg_coop_race.png",
+              "sha256": "e5262466d2800291b377763cc815d2ab4305d5b29bf4414b5433aeeb18132759",
+              "size": 1507687
+            },
+            "BepInEx/plugins/MenuAtmosphere/bg_single_race.png": {
+              "member": "Menu Atmosphere Mod v1.1.0 - Tricky Madness Mod/BepInEx/plugins/MenuAtmosphere/bg_single_race.png",
+              "sha256": "ac0061037b8a75e1325cd6b3d011f2ce204d4d833adac15f78c94fe4bdb6059e",
+              "size": 1186086
+            },
             "BepInEx/plugins/MenuAtmosphere/flag_alps.png": {
-              "member": "Menu Atmosphere Mod v1.0.0 - Tricky Madness Mod/BepInEx/plugins/MenuAtmosphere/flag_alps.png",
+              "member": "Menu Atmosphere Mod v1.1.0 - Tricky Madness Mod/BepInEx/plugins/MenuAtmosphere/flag_alps.png",
               "sha256": "3e82f02ab119cb2ff19095f3ed3f1db05d0a098f92ef750477b3c0e1aaa9c36a",
               "size": 306685
+            },
+            "BepInEx/plugins/MenuAtmosphere/frame.png": {
+              "member": "Menu Atmosphere Mod v1.1.0 - Tricky Madness Mod/BepInEx/plugins/MenuAtmosphere/frame.png",
+              "sha256": "25b3ecd3c31b088400f8a7d6d7864c548ddb76204ac44df77338431802ce235f",
+              "size": 7791
             }
           }
         }
@@ -10275,5 +10295,5 @@
       }
     }
   ],
-  "updated": "2026-12-17T19:45:16+00:00"
+  "updated": "2026-12-17T19:45:22+00:00"
 }
