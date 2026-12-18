@@ -49,7 +49,7 @@
       "requires": {
         "level-hook": ">=2.19.0"
       },
-      "tested_tm_build": "26061059",
+      "tested_tm_build": "27484041",
       "builds": {
         "mac": {
           "source": "custom-maps",
@@ -3985,7 +3985,7 @@
         "TrickyMaddnessLevelHook.cfg"
       ],
       "requires": {},
-      "tested_tm_build": "27451643",
+      "tested_tm_build": "27484041",
       "builds": {
         "any": {
           "source": "custom-maps",
@@ -4421,7 +4421,7 @@
         "com.mtv.radiobig.cfg"
       ],
       "requires": {},
-      "tested_tm_build": "26370662",
+      "tested_tm_build": "27484041",
       "builds": {
         "mac": {
           "parts": [
@@ -10145,7 +10145,7 @@
         "TrickyCircuit.cfg"
       ],
       "requires": {},
-      "tested_tm_build": "27451643",
+      "tested_tm_build": "27484041",
       "builds": {
         "any": {
           "source": "tricky-circuit",
@@ -10564,7 +10564,7 @@
         "FluffySnow.cfg"
       ],
       "requires": {},
-      "tested_tm_build": "27451643",
+      "tested_tm_build": "27484041",
       "builds": {
         "any": {
           "source": "fluffy-snow",
@@ -10597,7 +10597,7 @@
       "id": "couch-coop",
       "name": "Couch Co-op",
       "kind": "plugin",
-      "status": "beta",
+      "status": "unreleased",
       "author": "8bitgentleman",
       "version": "0.5.1",
       "description": "Local split-screen multiplayer.",
@@ -10637,5 +10637,5 @@
       }
     }
   ],
-  "updated": "2026-12-18T02:33:27+00:00"
+  "updated": "2026-12-18T02:42:39+00:00"
 }
