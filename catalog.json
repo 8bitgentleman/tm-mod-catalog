@@ -10203,7 +10203,7 @@
       "kind": "plugin",
       "status": "beta",
       "author": "8bitgentleman",
-      "version": "1.1.0",
+      "version": "2.0.0",
       "description": "Snow, wind and a frozen room behind the main menu.",
       "thumb": "thumbs/menu-atmosphere.png",
       "video": null,
@@ -10211,45 +10211,340 @@
         "MenuAtmosphere.cfg"
       ],
       "requires": {},
-      "tested_tm_build": "27451643",
+      "tested_tm_build": "27484041",
       "builds": {
         "any": {
           "source": "menu-atmosphere",
           "path": "",
-          "file": "Menu Atmosphere Mod v1.1.0 - Tricky Madness Mod.zip",
-          "size": 4714434,
-          "sha256": "3a64995d38a2db74e4a861834ac098fc4d14fe14aea4c70037831b3f3586d4bb",
+          "file": "Menu Atmosphere Mod v2.0.0 - Tricky Madness Mod.zip",
+          "size": 30643525,
+          "sha256": "d003c92f27bfd28de65dd51abb765846c8b8fe1ddba0a4c782aef7b51d41f011",
           "files": {
             "BepInEx/plugins/MenuAtmosphere/MenuAtmosphere.dll": {
-              "member": "Menu Atmosphere Mod v1.1.0 - Tricky Madness Mod/BepInEx/plugins/MenuAtmosphere/MenuAtmosphere.dll",
-              "sha256": "09d2aab2ec896e5ca3576f362936b23bc5038ef851a1eae66e1bb83e0291fa6e",
-              "size": 59904,
+              "member": "Menu Atmosphere Mod v2.0.0 - Tricky Madness Mod/BepInEx/plugins/MenuAtmosphere/MenuAtmosphere.dll",
+              "sha256": "452a3eefa905d3de02604c3b000263fc9cecfd5265f650be771e8a0d9a6b5507",
+              "size": 163328,
               "exec": true
             },
             "BepInEx/plugins/MenuAtmosphere/bg_circuit_race.png": {
-              "member": "Menu Atmosphere Mod v1.1.0 - Tricky Madness Mod/BepInEx/plugins/MenuAtmosphere/bg_circuit_race.png",
-              "sha256": "04533c0521eaf2400935780a1ea7ab44044c51c1d8f9372019b62a7509a06527",
-              "size": 1677599
+              "member": "Menu Atmosphere Mod v2.0.0 - Tricky Madness Mod/BepInEx/plugins/MenuAtmosphere/bg_circuit_race.png",
+              "sha256": "5357d02b41fe3de576bc456b1605087be4058e9377e1ce12f4b2af4287aa856d",
+              "size": 1758738
             },
             "BepInEx/plugins/MenuAtmosphere/bg_coop_race.png": {
-              "member": "Menu Atmosphere Mod v1.1.0 - Tricky Madness Mod/BepInEx/plugins/MenuAtmosphere/bg_coop_race.png",
+              "member": "Menu Atmosphere Mod v2.0.0 - Tricky Madness Mod/BepInEx/plugins/MenuAtmosphere/bg_coop_race.png",
               "sha256": "e5262466d2800291b377763cc815d2ab4305d5b29bf4414b5433aeeb18132759",
               "size": 1507687
             },
             "BepInEx/plugins/MenuAtmosphere/bg_single_race.png": {
-              "member": "Menu Atmosphere Mod v1.1.0 - Tricky Madness Mod/BepInEx/plugins/MenuAtmosphere/bg_single_race.png",
+              "member": "Menu Atmosphere Mod v2.0.0 - Tricky Madness Mod/BepInEx/plugins/MenuAtmosphere/bg_single_race.png",
               "sha256": "ac0061037b8a75e1325cd6b3d011f2ce204d4d833adac15f78c94fe4bdb6059e",
               "size": 1186086
             },
             "BepInEx/plugins/MenuAtmosphere/flag_alps.png": {
-              "member": "Menu Atmosphere Mod v1.1.0 - Tricky Madness Mod/BepInEx/plugins/MenuAtmosphere/flag_alps.png",
+              "member": "Menu Atmosphere Mod v2.0.0 - Tricky Madness Mod/BepInEx/plugins/MenuAtmosphere/flag_alps.png",
               "sha256": "3e82f02ab119cb2ff19095f3ed3f1db05d0a098f92ef750477b3c0e1aaa9c36a",
               "size": 306685
             },
             "BepInEx/plugins/MenuAtmosphere/frame.png": {
-              "member": "Menu Atmosphere Mod v1.1.0 - Tricky Madness Mod/BepInEx/plugins/MenuAtmosphere/frame.png",
+              "member": "Menu Atmosphere Mod v2.0.0 - Tricky Madness Mod/BepInEx/plugins/MenuAtmosphere/frame.png",
               "sha256": "25b3ecd3c31b088400f8a7d6d7864c548ddb76204ac44df77338431802ce235f",
               "size": 7791
+            },
+            "BepInEx/plugins/MenuAtmosphere/lift_chair_frame.obj": {
+              "member": "Menu Atmosphere Mod v2.0.0 - Tricky Madness Mod/BepInEx/plugins/MenuAtmosphere/lift_chair_frame.obj",
+              "sha256": "58452f288079f55cea8f75ce63a98760f18c5fdbe3458f65f9029da6487f0476",
+              "size": 81278
+            },
+            "BepInEx/plugins/MenuAtmosphere/lift_chair_seat.obj": {
+              "member": "Menu Atmosphere Mod v2.0.0 - Tricky Madness Mod/BepInEx/plugins/MenuAtmosphere/lift_chair_seat.obj",
+              "sha256": "91155c40b2dfbc4191a0f8c81188461cc3fd91e759dbf76b2f9d97d247396e5f",
+              "size": 18154
+            },
+            "BepInEx/plugins/MenuAtmosphere/lift_chair_snow.obj": {
+              "member": "Menu Atmosphere Mod v2.0.0 - Tricky Madness Mod/BepInEx/plugins/MenuAtmosphere/lift_chair_snow.obj",
+              "sha256": "2bc297ec51d214ed67133a61e4b1c58c3ec3401ebb019c3ac0e0cb4ae39d77b9",
+              "size": 52115
+            },
+            "BepInEx/plugins/MenuAtmosphere/lift_frame.obj": {
+              "member": "Menu Atmosphere Mod v2.0.0 - Tricky Madness Mod/BepInEx/plugins/MenuAtmosphere/lift_frame.obj",
+              "sha256": "79a6bf3bb43a6818de9ad0530bdb21ba31e2f888ef1c23a1cf139fb29abeedc2",
+              "size": 480592
+            },
+            "BepInEx/plugins/MenuAtmosphere/lift_ice.obj": {
+              "member": "Menu Atmosphere Mod v2.0.0 - Tricky Madness Mod/BepInEx/plugins/MenuAtmosphere/lift_ice.obj",
+              "sha256": "49c22dd0aa62a6b35971682eb4f060dd1d75444a17cdb7f4744ca9caf3508e0b",
+              "size": 1513788
+            },
+            "BepInEx/plugins/MenuAtmosphere/lift_ice.png": {
+              "member": "Menu Atmosphere Mod v2.0.0 - Tricky Madness Mod/BepInEx/plugins/MenuAtmosphere/lift_ice.png",
+              "sha256": "09b389f13d6b86a9bcbbd9de08c6565717f1fd2c5959438fa4a248feacf22b44",
+              "size": 197827
+            },
+            "BepInEx/plugins/MenuAtmosphere/lift_ice_n.png": {
+              "member": "Menu Atmosphere Mod v2.0.0 - Tricky Madness Mod/BepInEx/plugins/MenuAtmosphere/lift_ice_n.png",
+              "sha256": "f465cb23c909e534d46e1dba01757510fa07ed8f7a4cd1752ff4d539e2a8f9e3",
+              "size": 642648
+            },
+            "BepInEx/plugins/MenuAtmosphere/lift_roof.obj": {
+              "member": "Menu Atmosphere Mod v2.0.0 - Tricky Madness Mod/BepInEx/plugins/MenuAtmosphere/lift_roof.obj",
+              "sha256": "df380f91bfe167b553adc809327bc71b2c22e74748340fb0cba2a03f808d38b0",
+              "size": 457964
+            },
+            "BepInEx/plugins/MenuAtmosphere/lift_snow.obj": {
+              "member": "Menu Atmosphere Mod v2.0.0 - Tricky Madness Mod/BepInEx/plugins/MenuAtmosphere/lift_snow.obj",
+              "sha256": "542bc6f982bb24d99147bed72ee21d43d138743c0a9180d33aebea0cdf26c6f6",
+              "size": 1839206
+            },
+            "BepInEx/plugins/MenuAtmosphere/lift_steel.png": {
+              "member": "Menu Atmosphere Mod v2.0.0 - Tricky Madness Mod/BepInEx/plugins/MenuAtmosphere/lift_steel.png",
+              "sha256": "85f45c40df0411cb80c3b453cbee0fe328512c62dd8053f9c1f0a29e42556e3b",
+              "size": 225943
+            },
+            "BepInEx/plugins/MenuAtmosphere/lift_steel_n.png": {
+              "member": "Menu Atmosphere Mod v2.0.0 - Tricky Madness Mod/BepInEx/plugins/MenuAtmosphere/lift_steel_n.png",
+              "sha256": "4250bee9297fcc0514819660bdaa07a2b4124de58de3760e0bd46b5f17ccb86d",
+              "size": 419691
+            },
+            "BepInEx/plugins/MenuAtmosphere/lift_wood.png": {
+              "member": "Menu Atmosphere Mod v2.0.0 - Tricky Madness Mod/BepInEx/plugins/MenuAtmosphere/lift_wood.png",
+              "sha256": "a58115d2552bae25410fae133d82b7738bcfda6de32583c953fe7dfb365defc0",
+              "size": 318939
+            },
+            "BepInEx/plugins/MenuAtmosphere/lift_wood_n.png": {
+              "member": "Menu Atmosphere Mod v2.0.0 - Tricky Madness Mod/BepInEx/plugins/MenuAtmosphere/lift_wood_n.png",
+              "sha256": "2b25f6f504c83148f1b0a5dd704e9dc7d8e644d57c24b37371a4a280c02dfdea",
+              "size": 336276
+            },
+            "BepInEx/plugins/MenuAtmosphere/lobby_chair.obj": {
+              "member": "Menu Atmosphere Mod v2.0.0 - Tricky Madness Mod/BepInEx/plugins/MenuAtmosphere/lobby_chair.obj",
+              "sha256": "fe3bdf0a4c3f09465515512a186878abde286ee2ea608c74ebe442de5287efe4",
+              "size": 26297
+            },
+            "BepInEx/plugins/MenuAtmosphere/lobby_chair.png": {
+              "member": "Menu Atmosphere Mod v2.0.0 - Tricky Madness Mod/BepInEx/plugins/MenuAtmosphere/lobby_chair.png",
+              "sha256": "c95fc2fdc033058660b30acc92b84b15b9794ab458fc7d0d965697fdf505efdd",
+              "size": 182117
+            },
+            "BepInEx/plugins/MenuAtmosphere/menuatmosphere_anims": {
+              "member": "Menu Atmosphere Mod v2.0.0 - Tricky Madness Mod/BepInEx/plugins/MenuAtmosphere/menuatmosphere_anims",
+              "sha256": "9053ab51696937d5517e7baa95d4f373f6779374025f3d2c401028b56eb2ea47",
+              "size": 196174
+            },
+            "BepInEx/plugins/MenuAtmosphere/patio_chair_recline20.obj": {
+              "member": "Menu Atmosphere Mod v2.0.0 - Tricky Madness Mod/BepInEx/plugins/MenuAtmosphere/patio_chair_recline20.obj",
+              "sha256": "aaf9cde5c67d0c160645d75530753354ebe1d78fd43d8ff41ec3b26b4caaf2e9",
+              "size": 23368
+            },
+            "BepInEx/plugins/MenuAtmosphere/patio_chair_recline20.png": {
+              "member": "Menu Atmosphere Mod v2.0.0 - Tricky Madness Mod/BepInEx/plugins/MenuAtmosphere/patio_chair_recline20.png",
+              "sha256": "5d833968b446b0e485a66352d66d5d1babdfe698bc01e948ebc06d39f4f831da",
+              "size": 239571
+            },
+            "BepInEx/plugins/MenuAtmosphere/sign_freestyle.png": {
+              "member": "Menu Atmosphere Mod v2.0.0 - Tricky Madness Mod/BepInEx/plugins/MenuAtmosphere/sign_freestyle.png",
+              "sha256": "2fcd87c7bd598c1602899b9da08211a4d79e9aa32fb4b4b40bd792c863ad1ef4",
+              "size": 106020
+            },
+            "BepInEx/plugins/MenuAtmosphere/sign_intermediate.png": {
+              "member": "Menu Atmosphere Mod v2.0.0 - Tricky Madness Mod/BepInEx/plugins/MenuAtmosphere/sign_intermediate.png",
+              "sha256": "e73be8cf4f0b2ad374e89bffaa9a658af06524d047be4f347c5418b34d9f514b",
+              "size": 105079
+            },
+            "BepInEx/plugins/MenuAtmosphere/sign_pro.png": {
+              "member": "Menu Atmosphere Mod v2.0.0 - Tricky Madness Mod/BepInEx/plugins/MenuAtmosphere/sign_pro.png",
+              "sha256": "c1d0573828341c4b17331542393e3d1f368bb2386900a012781a907fc24f34c9",
+              "size": 112263
+            },
+            "BepInEx/plugins/MenuAtmosphere/sign_race.png": {
+              "member": "Menu Atmosphere Mod v2.0.0 - Tricky Madness Mod/BepInEx/plugins/MenuAtmosphere/sign_race.png",
+              "sha256": "dd3264b31d94d7a0aba3de4c99935f7956aa0c145174b25365abbb9e930ba97c",
+              "size": 110810
+            },
+            "BepInEx/plugins/MenuAtmosphere/sign_rookie.png": {
+              "member": "Menu Atmosphere Mod v2.0.0 - Tricky Madness Mod/BepInEx/plugins/MenuAtmosphere/sign_rookie.png",
+              "sha256": "19a2f9facc6c62e045db41ecbb5eee6e254a966230521f4ed40f3c2b753b7211",
+              "size": 106390
+            },
+            "BepInEx/plugins/MenuAtmosphere/sign_timetrials.png": {
+              "member": "Menu Atmosphere Mod v2.0.0 - Tricky Madness Mod/BepInEx/plugins/MenuAtmosphere/sign_timetrials.png",
+              "sha256": "f3a6d67d26402136e45d1b54702f9093328c40e4410e5b010304ce4f52144e6d",
+              "size": 107977
+            },
+            "BepInEx/plugins/MenuAtmosphere/sky/cubemap_day1/nx.png": {
+              "member": "Menu Atmosphere Mod v2.0.0 - Tricky Madness Mod/BepInEx/plugins/MenuAtmosphere/sky/cubemap_day1/nx.png",
+              "sha256": "815e61e9b881472139f68878f864202eb7c63f917b3b6541d5304a8f115222fe",
+              "size": 1246411
+            },
+            "BepInEx/plugins/MenuAtmosphere/sky/cubemap_day1/ny.png": {
+              "member": "Menu Atmosphere Mod v2.0.0 - Tricky Madness Mod/BepInEx/plugins/MenuAtmosphere/sky/cubemap_day1/ny.png",
+              "sha256": "54d14499f790d7c52e3bfe75cddb9cfbdfc03124fdf5c72ecdc85fb48dd3ae92",
+              "size": 1461052
+            },
+            "BepInEx/plugins/MenuAtmosphere/sky/cubemap_day1/nz.png": {
+              "member": "Menu Atmosphere Mod v2.0.0 - Tricky Madness Mod/BepInEx/plugins/MenuAtmosphere/sky/cubemap_day1/nz.png",
+              "sha256": "3cb547bdc96dd6a098a3fe0a7a3e0a15c4ee0ac6123563ed13e882c5d55145a2",
+              "size": 1317795
+            },
+            "BepInEx/plugins/MenuAtmosphere/sky/cubemap_day1/px.png": {
+              "member": "Menu Atmosphere Mod v2.0.0 - Tricky Madness Mod/BepInEx/plugins/MenuAtmosphere/sky/cubemap_day1/px.png",
+              "sha256": "ed8df7c3a05bbd47a8431d8c611555ae4ff8215b9f54c2009034ae616e7146c3",
+              "size": 1248841
+            },
+            "BepInEx/plugins/MenuAtmosphere/sky/cubemap_day1/py.png": {
+              "member": "Menu Atmosphere Mod v2.0.0 - Tricky Madness Mod/BepInEx/plugins/MenuAtmosphere/sky/cubemap_day1/py.png",
+              "sha256": "9baa379134f118edc136b86c2fe4d7ba4524cbc3044ad28734aad4f821764c8f",
+              "size": 738646
+            },
+            "BepInEx/plugins/MenuAtmosphere/sky/cubemap_day1/pz.png": {
+              "member": "Menu Atmosphere Mod v2.0.0 - Tricky Madness Mod/BepInEx/plugins/MenuAtmosphere/sky/cubemap_day1/pz.png",
+              "sha256": "ef12684b50cb30653e542d9a0209e40c957738aa72b479329d3ab7196616b52b",
+              "size": 1193758
+            },
+            "BepInEx/plugins/MenuAtmosphere/sky/cubemap_evening1/nx.png": {
+              "member": "Menu Atmosphere Mod v2.0.0 - Tricky Madness Mod/BepInEx/plugins/MenuAtmosphere/sky/cubemap_evening1/nx.png",
+              "sha256": "c0bce3dd6e28c46e505f0250c8a20c1843d896c0130ee0dff3b77a7a532278a6",
+              "size": 864257
+            },
+            "BepInEx/plugins/MenuAtmosphere/sky/cubemap_evening1/ny.png": {
+              "member": "Menu Atmosphere Mod v2.0.0 - Tricky Madness Mod/BepInEx/plugins/MenuAtmosphere/sky/cubemap_evening1/ny.png",
+              "sha256": "dab000567c690c7e02add8f76127c8e865ad5c5c8889217c01d0a8ea30dede5b",
+              "size": 1012623
+            },
+            "BepInEx/plugins/MenuAtmosphere/sky/cubemap_evening1/nz.png": {
+              "member": "Menu Atmosphere Mod v2.0.0 - Tricky Madness Mod/BepInEx/plugins/MenuAtmosphere/sky/cubemap_evening1/nz.png",
+              "sha256": "a62a4c4ca9ddbaa0949d413d9f27578982459046c96a954d4900dbf4e0d266b8",
+              "size": 915273
+            },
+            "BepInEx/plugins/MenuAtmosphere/sky/cubemap_evening1/px.png": {
+              "member": "Menu Atmosphere Mod v2.0.0 - Tricky Madness Mod/BepInEx/plugins/MenuAtmosphere/sky/cubemap_evening1/px.png",
+              "sha256": "804eedee0eec43a0a2eadc995aab1d00a1326c62c6fc104fc82310ae0500c497",
+              "size": 808122
+            },
+            "BepInEx/plugins/MenuAtmosphere/sky/cubemap_evening1/py.png": {
+              "member": "Menu Atmosphere Mod v2.0.0 - Tricky Madness Mod/BepInEx/plugins/MenuAtmosphere/sky/cubemap_evening1/py.png",
+              "sha256": "fa6dec3c902e7c4bb759080f31173dfa46d90bb22253bad3b454e3d1cab0f208",
+              "size": 188614
+            },
+            "BepInEx/plugins/MenuAtmosphere/sky/cubemap_evening1/pz.png": {
+              "member": "Menu Atmosphere Mod v2.0.0 - Tricky Madness Mod/BepInEx/plugins/MenuAtmosphere/sky/cubemap_evening1/pz.png",
+              "sha256": "508fc733c85479d51d3d72a217f87e04a4d8c99f7f2949d80fce48ea1b12242b",
+              "size": 768171
+            },
+            "BepInEx/plugins/MenuAtmosphere/sky/cubemap_night1/nx.png": {
+              "member": "Menu Atmosphere Mod v2.0.0 - Tricky Madness Mod/BepInEx/plugins/MenuAtmosphere/sky/cubemap_night1/nx.png",
+              "sha256": "f67e24f0316f3db022fc7fb3f185aac527bf91713b42b6e8d1815a227ecebeeb",
+              "size": 582919
+            },
+            "BepInEx/plugins/MenuAtmosphere/sky/cubemap_night1/ny.png": {
+              "member": "Menu Atmosphere Mod v2.0.0 - Tricky Madness Mod/BepInEx/plugins/MenuAtmosphere/sky/cubemap_night1/ny.png",
+              "sha256": "ff55ad21523b7b6f1c4b186d059d94d8415f2983e50a178e45a085022ccc6875",
+              "size": 256387
+            },
+            "BepInEx/plugins/MenuAtmosphere/sky/cubemap_night1/nz.png": {
+              "member": "Menu Atmosphere Mod v2.0.0 - Tricky Madness Mod/BepInEx/plugins/MenuAtmosphere/sky/cubemap_night1/nz.png",
+              "sha256": "0512a9ebc53f5a56353a08d615040894c0415dd2bc7d073753dff2857e7011e1",
+              "size": 627606
+            },
+            "BepInEx/plugins/MenuAtmosphere/sky/cubemap_night1/px.png": {
+              "member": "Menu Atmosphere Mod v2.0.0 - Tricky Madness Mod/BepInEx/plugins/MenuAtmosphere/sky/cubemap_night1/px.png",
+              "sha256": "995fe856569965f7f2c84ea9cea5dc96e3e46994028cc21ddea243aa6030f853",
+              "size": 485455
+            },
+            "BepInEx/plugins/MenuAtmosphere/sky/cubemap_night1/py.png": {
+              "member": "Menu Atmosphere Mod v2.0.0 - Tricky Madness Mod/BepInEx/plugins/MenuAtmosphere/sky/cubemap_night1/py.png",
+              "sha256": "c03f4ed076542da4fbbfea53e1dc8b3181692e758a202706ccf9626a64a91f43",
+              "size": 397318
+            },
+            "BepInEx/plugins/MenuAtmosphere/sky/cubemap_night1/pz.png": {
+              "member": "Menu Atmosphere Mod v2.0.0 - Tricky Madness Mod/BepInEx/plugins/MenuAtmosphere/sky/cubemap_night1/pz.png",
+              "sha256": "ea228a398c6993aa3198cd1fdcf0e6d109f99afdfc14b9efc07a1493734c2380",
+              "size": 500348
+            },
+            "BepInEx/plugins/MenuAtmosphere/sky/cubemap_starry/nx.png": {
+              "member": "Menu Atmosphere Mod v2.0.0 - Tricky Madness Mod/BepInEx/plugins/MenuAtmosphere/sky/cubemap_starry/nx.png",
+              "sha256": "d3134dd5e80d6283249f962aa9d4fa8527848d13e95c3f210c634a2fb4c20c4a",
+              "size": 596701
+            },
+            "BepInEx/plugins/MenuAtmosphere/sky/cubemap_starry/ny.png": {
+              "member": "Menu Atmosphere Mod v2.0.0 - Tricky Madness Mod/BepInEx/plugins/MenuAtmosphere/sky/cubemap_starry/ny.png",
+              "sha256": "049b54632f1ac8d885e09af049a598d1ea2d326273553e75faf04f43ac6e8305",
+              "size": 1080362
+            },
+            "BepInEx/plugins/MenuAtmosphere/sky/cubemap_starry/nz.png": {
+              "member": "Menu Atmosphere Mod v2.0.0 - Tricky Madness Mod/BepInEx/plugins/MenuAtmosphere/sky/cubemap_starry/nz.png",
+              "sha256": "eda309f9b11695ac96200f56465f92a266ef2bd8a9462e282897c8119ec94f16",
+              "size": 654076
+            },
+            "BepInEx/plugins/MenuAtmosphere/sky/cubemap_starry/px.png": {
+              "member": "Menu Atmosphere Mod v2.0.0 - Tricky Madness Mod/BepInEx/plugins/MenuAtmosphere/sky/cubemap_starry/px.png",
+              "sha256": "76809b9f11fa8f8f193f01ec737f37832d6d30abe9d246ee2161f33e3772fed1",
+              "size": 612447
+            },
+            "BepInEx/plugins/MenuAtmosphere/sky/cubemap_starry/py.png": {
+              "member": "Menu Atmosphere Mod v2.0.0 - Tricky Madness Mod/BepInEx/plugins/MenuAtmosphere/sky/cubemap_starry/py.png",
+              "sha256": "4aeb033013ce28965676f2c04b096b8ebb1e8806f66daa4b4c550a04e37e2801",
+              "size": 56579
+            },
+            "BepInEx/plugins/MenuAtmosphere/sky/cubemap_starry/pz.png": {
+              "member": "Menu Atmosphere Mod v2.0.0 - Tricky Madness Mod/BepInEx/plugins/MenuAtmosphere/sky/cubemap_starry/pz.png",
+              "sha256": "9ed93fd4bfcee970a5f36fd932e988c8a89fb86c85589fc1dc90d0f0820f3830",
+              "size": 597335
+            },
+            "BepInEx/plugins/MenuAtmosphere/sky/earthlike_planet_close/nx.png": {
+              "member": "Menu Atmosphere Mod v2.0.0 - Tricky Madness Mod/BepInEx/plugins/MenuAtmosphere/sky/earthlike_planet_close/nx.png",
+              "sha256": "7729c1e45d47a4db06b19273e5f25cbd56c785e97e281747c3510bba3e63a68c",
+              "size": 144950
+            },
+            "BepInEx/plugins/MenuAtmosphere/sky/earthlike_planet_close/ny.png": {
+              "member": "Menu Atmosphere Mod v2.0.0 - Tricky Madness Mod/BepInEx/plugins/MenuAtmosphere/sky/earthlike_planet_close/ny.png",
+              "sha256": "3b047cc0fa06b8d7e3d020871d26c2701e60ff0615f8bdf66998a6170f658ffb",
+              "size": 61089
+            },
+            "BepInEx/plugins/MenuAtmosphere/sky/earthlike_planet_close/nz.png": {
+              "member": "Menu Atmosphere Mod v2.0.0 - Tricky Madness Mod/BepInEx/plugins/MenuAtmosphere/sky/earthlike_planet_close/nz.png",
+              "sha256": "3b7e5ecef3be072261c21652afebdc1b41a634802ac59d0bdf8ef9a9fc65d6ea",
+              "size": 274028
+            },
+            "BepInEx/plugins/MenuAtmosphere/sky/earthlike_planet_close/px.png": {
+              "member": "Menu Atmosphere Mod v2.0.0 - Tricky Madness Mod/BepInEx/plugins/MenuAtmosphere/sky/earthlike_planet_close/px.png",
+              "sha256": "13744831e7ea822f5ca46ec3cb224d95a0f63f7d84cabfc110e42a03376be2b4",
+              "size": 151388
+            },
+            "BepInEx/plugins/MenuAtmosphere/sky/earthlike_planet_close/py.png": {
+              "member": "Menu Atmosphere Mod v2.0.0 - Tricky Madness Mod/BepInEx/plugins/MenuAtmosphere/sky/earthlike_planet_close/py.png",
+              "sha256": "69c2ea0af46ed4366bbdf443c13501b9e8e8c828b1afeb330591622b5cda7c2c",
+              "size": 72571
+            },
+            "BepInEx/plugins/MenuAtmosphere/sky/earthlike_planet_close/pz.png": {
+              "member": "Menu Atmosphere Mod v2.0.0 - Tricky Madness Mod/BepInEx/plugins/MenuAtmosphere/sky/earthlike_planet_close/pz.png",
+              "sha256": "36d7cdf2c632055a27ee78b52c6ca9d937bc1fe6d0a351bb23a4a69a227b0a8b",
+              "size": 112119
+            },
+            "BepInEx/plugins/MenuAtmosphere/sticker_circuit.png": {
+              "member": "Menu Atmosphere Mod v2.0.0 - Tricky Madness Mod/BepInEx/plugins/MenuAtmosphere/sticker_circuit.png",
+              "sha256": "ad4ae2f3c68311a53b158acb23f247c7559eb61c092dfef38935eaac7ab8289d",
+              "size": 286655
+            },
+            "BepInEx/plugins/MenuAtmosphere/sticker_jam.png": {
+              "member": "Menu Atmosphere Mod v2.0.0 - Tricky Madness Mod/BepInEx/plugins/MenuAtmosphere/sticker_jam.png",
+              "sha256": "72744d91426f778595b9b4f06d64d4929c369ebc4610f47bff340e74149b0b4d",
+              "size": 140976
+            },
+            "BepInEx/plugins/MenuAtmosphere/sticker_single.png": {
+              "member": "Menu Atmosphere Mod v2.0.0 - Tricky Madness Mod/BepInEx/plugins/MenuAtmosphere/sticker_single.png",
+              "sha256": "1059632fcb8dae5dc6dfacc0ddc01d444091723fb4613b75af5173fb5cfe152f",
+              "size": 308754
+            },
+            "BepInEx/plugins/MenuAtmosphere/tm_snow_albedo.png": {
+              "member": "Menu Atmosphere Mod v2.0.0 - Tricky Madness Mod/BepInEx/plugins/MenuAtmosphere/tm_snow_albedo.png",
+              "sha256": "e0ad6c09e1da7f951549775de27450c585ccb2836fa947293db0f4e1c91015ac",
+              "size": 49122
+            },
+            "BepInEx/plugins/MenuAtmosphere/tm_snow_normal.png": {
+              "member": "Menu Atmosphere Mod v2.0.0 - Tricky Madness Mod/BepInEx/plugins/MenuAtmosphere/tm_snow_normal.png",
+              "sha256": "854b3325187260875d805f8ce78a1f8a086c3234fd41ccdb94a20118a6407c18",
+              "size": 1815920
             }
           }
         }
@@ -10342,5 +10637,5 @@
       }
     }
   ],
-  "updated": "2026-12-18T01:33:56+00:00"
+  "updated": "2026-12-18T02:33:27+00:00"
 }
