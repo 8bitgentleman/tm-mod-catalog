@@ -3485,7 +3485,7 @@
       "author": "8bitgentleman",
       "version": "1.1",
       "description": "Courses from Raw Thrills' arcade snowboard and ski games.",
-      "thumb": null,
+      "thumb": "thumbs/rawthrills-ports.png",
       "video": null,
       "requires": {
         "level-hook": ">=2.8.2"
@@ -3760,7 +3760,7 @@
       "author": "8bitgentleman",
       "version": "1.1",
       "description": "Courses from WildTangent's early-2000s PC snowboard games.",
-      "thumb": null,
+      "thumb": "thumbs/wildtangent-ports.png",
       "video": null,
       "requires": {
         "level-hook": ">=2.19.1"
