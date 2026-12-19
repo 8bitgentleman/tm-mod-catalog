@@ -3968,6 +3968,362 @@
       }
     },
     {
+      "id": "powder-ports",
+      "name": "Project Powder Ports",
+      "kind": "maps",
+      "status": "stable",
+      "author": "8bitgentleman",
+      "version": "1.0",
+      "description": "Courses from Project Powder (Riding Star / SnowBound Online), the Korean PC snowboard MMO.",
+      "thumb": null,
+      "video": null,
+      "requires": {
+        "level-hook": ">=2.23.0"
+      },
+      "tested_tm_build": "27484041",
+      "builds": {
+        "mac": {
+          "source": "custom-maps",
+          "path": "Project Powder Ports",
+          "file": "Project Powder Ports v1.0 (macOS).zip",
+          "size": 311514895,
+          "sha256": "e05063c8206cad411b0cc6ad116b8d920e53629fba26c05dd424b2634dafbf9f",
+          "files": {
+            "Maps/Project Powder - Chachapoyas 1.aipaths.txt": {
+              "member": "Project Powder Ports v1.0 (macOS)/Maps/Project Powder - Chachapoyas 1.aipaths.txt",
+              "sha256": "ee0e3f48dbf6e17e74f96dd811a7385b4f0eb2363ae671a9ab3214ac5fc636a1",
+              "size": 296
+            },
+            "Maps/Project Powder - Chachapoyas 1.asset": {
+              "member": "Project Powder Ports v1.0 (macOS)/Maps/Project Powder - Chachapoyas 1.asset",
+              "sha256": "c2cb193ae3a09d558078bf016ea0b42c91f7081fcb642c77f69f12f9ba9abab4",
+              "size": 11057559
+            },
+            "Maps/Project Powder - Chachapoyas 1.png": {
+              "member": "Project Powder Ports v1.0 (macOS)/Maps/Project Powder - Chachapoyas 1.png",
+              "sha256": "3f0433c6b4d0eea586df37fd7cbc2367d44dc8ed2df3ad6fc2f64569ef64856c",
+              "size": 643144
+            },
+            "Maps/Project Powder - Chachapoyas 2.aipaths.txt": {
+              "member": "Project Powder Ports v1.0 (macOS)/Maps/Project Powder - Chachapoyas 2.aipaths.txt",
+              "sha256": "13fa06965e27c08ffe09bd6236597ebc00b6615a7d21d289ab1c398d50990402",
+              "size": 296
+            },
+            "Maps/Project Powder - Chachapoyas 2.asset": {
+              "member": "Project Powder Ports v1.0 (macOS)/Maps/Project Powder - Chachapoyas 2.asset",
+              "sha256": "114d5de1331f0b67e0c7a8d0be823cde49d0038ae952dff2b76c6ff6446b1e0a",
+              "size": 11417500
+            },
+            "Maps/Project Powder - Chachapoyas 2.png": {
+              "member": "Project Powder Ports v1.0 (macOS)/Maps/Project Powder - Chachapoyas 2.png",
+              "sha256": "de5a293abd2ee85771195f96945d677b6e128537385d1b50c8f45afdf5901c12",
+              "size": 358638
+            },
+            "Maps/Project Powder - Chachapoyas 3.aipaths.txt": {
+              "member": "Project Powder Ports v1.0 (macOS)/Maps/Project Powder - Chachapoyas 3.aipaths.txt",
+              "sha256": "758a40b2ae9c1b5ee66c752be054d4c8490e852a2aece225d7bdb2a4974f917f",
+              "size": 296
+            },
+            "Maps/Project Powder - Chachapoyas 3.asset": {
+              "member": "Project Powder Ports v1.0 (macOS)/Maps/Project Powder - Chachapoyas 3.asset",
+              "sha256": "8ff8fabb2c656ad8ce6cf86591cf9fd0420e105777d53bf459b2324e94209887",
+              "size": 18335532
+            },
+            "Maps/Project Powder - Chachapoyas 3.png": {
+              "member": "Project Powder Ports v1.0 (macOS)/Maps/Project Powder - Chachapoyas 3.png",
+              "sha256": "4f7e01f22d27d915d9452b4555552e5919cfc1f9f255699b92ee62128cfc68f2",
+              "size": 568854
+            },
+            "Maps/Project Powder - Chagall 1.aipaths.txt": {
+              "member": "Project Powder Ports v1.0 (macOS)/Maps/Project Powder - Chagall 1.aipaths.txt",
+              "sha256": "97344a73a128c07a694c7708b8d27e6d3382b145d958b6a308a0a7b48c622dea",
+              "size": 288
+            },
+            "Maps/Project Powder - Chagall 1.asset": {
+              "member": "Project Powder Ports v1.0 (macOS)/Maps/Project Powder - Chagall 1.asset",
+              "sha256": "26ab3eeb9e071ba470c07431cc3f056007c1b4931cf7ad5f41a0abecfc32450a",
+              "size": 16342256
+            },
+            "Maps/Project Powder - Chagall 1.png": {
+              "member": "Project Powder Ports v1.0 (macOS)/Maps/Project Powder - Chagall 1.png",
+              "sha256": "bdb33b6c8f86bf052538d06bb698cd3017d650218db59bbdfe83192dc51d7130",
+              "size": 732484
+            },
+            "Maps/Project Powder - Chagall 2.aipaths.txt": {
+              "member": "Project Powder Ports v1.0 (macOS)/Maps/Project Powder - Chagall 2.aipaths.txt",
+              "sha256": "e944cecc7ecdcc496e941a8c9e07fe2e1b7f2a2554d84f3c071f0feef82888d0",
+              "size": 288
+            },
+            "Maps/Project Powder - Chagall 2.asset": {
+              "member": "Project Powder Ports v1.0 (macOS)/Maps/Project Powder - Chagall 2.asset",
+              "sha256": "d65e62bd88e8d368c6ee9d0077e5438819ad8cfc69c0d7bdf7abde0d668642f4",
+              "size": 14344338
+            },
+            "Maps/Project Powder - Chagall 2.png": {
+              "member": "Project Powder Ports v1.0 (macOS)/Maps/Project Powder - Chagall 2.png",
+              "sha256": "f3f24e86373bc638b81dcf00d06ceef0a73974b1d3e4c2e3cae88c8f9edfc795",
+              "size": 643822
+            },
+            "Maps/Project Powder - Eisen Watercourse 1.aipaths.txt": {
+              "member": "Project Powder Ports v1.0 (macOS)/Maps/Project Powder - Eisen Watercourse 1.aipaths.txt",
+              "sha256": "e7898798a353286311dd7b5601f6940208d58da694cd2582445f2b4783d5e24a",
+              "size": 308
+            },
+            "Maps/Project Powder - Eisen Watercourse 1.asset": {
+              "member": "Project Powder Ports v1.0 (macOS)/Maps/Project Powder - Eisen Watercourse 1.asset",
+              "sha256": "2ca34b97a9f72f1a81361e9a0712c91709c6df209d64bb7bc1fa06b172289e81",
+              "size": 12699872
+            },
+            "Maps/Project Powder - Eisen Watercourse 1.png": {
+              "member": "Project Powder Ports v1.0 (macOS)/Maps/Project Powder - Eisen Watercourse 1.png",
+              "sha256": "f347de43fb99f39f9ecc9b4bcd140d8c59e0beb713ad10d35976f1d0036fdf3f",
+              "size": 623291
+            },
+            "Maps/Project Powder - Eisen Watercourse 2.aipaths.txt": {
+              "member": "Project Powder Ports v1.0 (macOS)/Maps/Project Powder - Eisen Watercourse 2.aipaths.txt",
+              "sha256": "24dca6499afc79772e244547ad42737bf66e396ea07fe19f14ee4e7ed047480c",
+              "size": 308
+            },
+            "Maps/Project Powder - Eisen Watercourse 2.asset": {
+              "member": "Project Powder Ports v1.0 (macOS)/Maps/Project Powder - Eisen Watercourse 2.asset",
+              "sha256": "6ea100802b5ade0d8fec3e506e743d5c463454442737adbf7c2174afcb5c313b",
+              "size": 11798652
+            },
+            "Maps/Project Powder - Eisen Watercourse 2.png": {
+              "member": "Project Powder Ports v1.0 (macOS)/Maps/Project Powder - Eisen Watercourse 2.png",
+              "sha256": "999ad51013991b99febae14f292fe6ea98d53f86798765343f384da7933569bf",
+              "size": 528241
+            },
+            "Maps/Project Powder - Eisen Watercourse 3.aipaths.txt": {
+              "member": "Project Powder Ports v1.0 (macOS)/Maps/Project Powder - Eisen Watercourse 3.aipaths.txt",
+              "sha256": "50a218763cf2aecbf9db91d5c3cb4e9eab0e6d7f5131c08a9ee9ed5dcc56e0e5",
+              "size": 308
+            },
+            "Maps/Project Powder - Eisen Watercourse 3.asset": {
+              "member": "Project Powder Ports v1.0 (macOS)/Maps/Project Powder - Eisen Watercourse 3.asset",
+              "sha256": "d70cb555203e7d69a9fe7f005caf6fe098e92500325226f3362ca2b7dfbeec0f",
+              "size": 17869193
+            },
+            "Maps/Project Powder - Eisen Watercourse 3.png": {
+              "member": "Project Powder Ports v1.0 (macOS)/Maps/Project Powder - Eisen Watercourse 3.png",
+              "sha256": "c873cb55292b4d5654b1d6639156cd4c5323a982adb84bfd59742777da61097b",
+              "size": 640925
+            },
+            "Maps/Project Powder - Equilibrium.aipaths.txt": {
+              "member": "Project Powder Ports v1.0 (macOS)/Maps/Project Powder - Equilibrium.aipaths.txt",
+              "sha256": "4410c7f279eb27f8300a88291078f44e400d8ca9bad56c01ee1fb43e69cee930",
+              "size": 292
+            },
+            "Maps/Project Powder - Equilibrium.asset": {
+              "member": "Project Powder Ports v1.0 (macOS)/Maps/Project Powder - Equilibrium.asset",
+              "sha256": "4f10189375901dc16e95b608198119803c588beaecc7aa3b31881eec0a871c0f",
+              "size": 14386916
+            },
+            "Maps/Project Powder - Equilibrium.png": {
+              "member": "Project Powder Ports v1.0 (macOS)/Maps/Project Powder - Equilibrium.png",
+              "sha256": "a35de62e93af0630eb37e7c74334650ef0e0f80b142030825ab2838db94756fb",
+              "size": 509004
+            },
+            "Maps/Project Powder - Jansen's Forest 1.aipaths.txt": {
+              "member": "Project Powder Ports v1.0 (macOS)/Maps/Project Powder - Jansen's Forest 1.aipaths.txt",
+              "sha256": "0798164937354906999e1bc4bf288b8c268c411ccbbf445c57341d7fb13b76ee",
+              "size": 304
+            },
+            "Maps/Project Powder - Jansen's Forest 1.asset": {
+              "member": "Project Powder Ports v1.0 (macOS)/Maps/Project Powder - Jansen's Forest 1.asset",
+              "sha256": "c1064ff58b3af1c70a40ed79575f0ab0425ec419f748c19f952564ba7e8e221c",
+              "size": 12766547
+            },
+            "Maps/Project Powder - Jansen's Forest 1.png": {
+              "member": "Project Powder Ports v1.0 (macOS)/Maps/Project Powder - Jansen's Forest 1.png",
+              "sha256": "5fa8eca86b8acae93e7454555815e2a9a6365c58a7e33af94127dc4945e8daa3",
+              "size": 696874
+            },
+            "Maps/Project Powder - Jansen's Forest 2.aipaths.txt": {
+              "member": "Project Powder Ports v1.0 (macOS)/Maps/Project Powder - Jansen's Forest 2.aipaths.txt",
+              "sha256": "885c8cffb51ac377b33fe5edf540ce8d0434ef33d6563d1244f6579c87eb42d1",
+              "size": 304
+            },
+            "Maps/Project Powder - Jansen's Forest 2.asset": {
+              "member": "Project Powder Ports v1.0 (macOS)/Maps/Project Powder - Jansen's Forest 2.asset",
+              "sha256": "506c88583751d7056a23332a27273e36d518c34b7977a8cdefe27322873dc276",
+              "size": 16893965
+            },
+            "Maps/Project Powder - Jansen's Forest 2.png": {
+              "member": "Project Powder Ports v1.0 (macOS)/Maps/Project Powder - Jansen's Forest 2.png",
+              "sha256": "be56e9fed6c9362fc86be8e954d0cc9c2e45d4c3ca1e1c83ef36deb5d4114721",
+              "size": 440827
+            },
+            "Maps/Project Powder - Oblivion 1.aipaths.txt": {
+              "member": "Project Powder Ports v1.0 (macOS)/Maps/Project Powder - Oblivion 1.aipaths.txt",
+              "sha256": "5cea325abc1c102a4fc9239236267d4c04ba82776c01b7b96073c685bd73cd83",
+              "size": 290
+            },
+            "Maps/Project Powder - Oblivion 1.asset": {
+              "member": "Project Powder Ports v1.0 (macOS)/Maps/Project Powder - Oblivion 1.asset",
+              "sha256": "021abd6c9eb4ca26230b049cc1864e1749e84db4b904ed8b327d57665b323a09",
+              "size": 11959131
+            },
+            "Maps/Project Powder - Oblivion 1.png": {
+              "member": "Project Powder Ports v1.0 (macOS)/Maps/Project Powder - Oblivion 1.png",
+              "sha256": "27f9db27a897fef0f6df73a6441bb94674f286844dc085dc99bcba790a2dc5b0",
+              "size": 509296
+            },
+            "Maps/Project Powder - Oblivion 2.aipaths.txt": {
+              "member": "Project Powder Ports v1.0 (macOS)/Maps/Project Powder - Oblivion 2.aipaths.txt",
+              "sha256": "c212e6dc568953d955481a422e914d0f26a4396609c25dad8067d8454aeca37c",
+              "size": 290
+            },
+            "Maps/Project Powder - Oblivion 2.asset": {
+              "member": "Project Powder Ports v1.0 (macOS)/Maps/Project Powder - Oblivion 2.asset",
+              "sha256": "628b4dccdd1a15544e67dc0c54d5a9993511d60382cdc5e5634aa058ed5e73b5",
+              "size": 10754707
+            },
+            "Maps/Project Powder - Oblivion 2.png": {
+              "member": "Project Powder Ports v1.0 (macOS)/Maps/Project Powder - Oblivion 2.png",
+              "sha256": "f486c306258b8210197052ddcbf0994142ac8c09d42263871953282b32240623",
+              "size": 557232
+            },
+            "Maps/Project Powder - Oblivion 3.aipaths.txt": {
+              "member": "Project Powder Ports v1.0 (macOS)/Maps/Project Powder - Oblivion 3.aipaths.txt",
+              "sha256": "78b58d1d9059ae9690913fe2f24466dce2b12c3a4b0b7da06b2cad24e4ed0f57",
+              "size": 290
+            },
+            "Maps/Project Powder - Oblivion 3.asset": {
+              "member": "Project Powder Ports v1.0 (macOS)/Maps/Project Powder - Oblivion 3.asset",
+              "sha256": "196b477f20604eb514f0e91d275a4854c05ae8a4ded3fbeee9190feb8492bdc3",
+              "size": 19144423
+            },
+            "Maps/Project Powder - Oblivion 3.png": {
+              "member": "Project Powder Ports v1.0 (macOS)/Maps/Project Powder - Oblivion 3.png",
+              "sha256": "e8f214c6fda6be267061a81f93fc86209f8bf2127f3fa1b6530dee7875aafbec",
+              "size": 553937
+            },
+            "Maps/Project Powder - Sand Madness.aipaths.txt": {
+              "member": "Project Powder Ports v1.0 (macOS)/Maps/Project Powder - Sand Madness.aipaths.txt",
+              "sha256": "feacac1abc2ab1fb69ab9a60c4f3f2fd89acf0d6a5f0cbbf3fe64a4e1891beac",
+              "size": 294
+            },
+            "Maps/Project Powder - Sand Madness.asset": {
+              "member": "Project Powder Ports v1.0 (macOS)/Maps/Project Powder - Sand Madness.asset",
+              "sha256": "433b42dc8cc933be75af4652e1acd4a2a30a495a6290cdc8234ad9338555859c",
+              "size": 13538897
+            },
+            "Maps/Project Powder - Sand Madness.png": {
+              "member": "Project Powder Ports v1.0 (macOS)/Maps/Project Powder - Sand Madness.png",
+              "sha256": "c9a7537c40412966447f2b3c0c47ee3742e0543b51ab8534570ada9a7388bda8",
+              "size": 395078
+            },
+            "Maps/Project Powder - Santa Claus.aipaths.txt": {
+              "member": "Project Powder Ports v1.0 (macOS)/Maps/Project Powder - Santa Claus.aipaths.txt",
+              "sha256": "87081aade0d58517704f330687706dc53d4b21904ece95af1fd04d665023cb2e",
+              "size": 292
+            },
+            "Maps/Project Powder - Santa Claus.asset": {
+              "member": "Project Powder Ports v1.0 (macOS)/Maps/Project Powder - Santa Claus.asset",
+              "sha256": "adb5754f065318b238dfdca0f7605ef82983623fe498d6b933c7eb51988a4d0e",
+              "size": 11976345
+            },
+            "Maps/Project Powder - Santa Claus.png": {
+              "member": "Project Powder Ports v1.0 (macOS)/Maps/Project Powder - Santa Claus.png",
+              "sha256": "c383fe68ec5c8db714b0144429449bf4d7dc73e63d31de5950f07f4437fc12a1",
+              "size": 550227
+            },
+            "Maps/Project Powder - Shangri-La.aipaths.txt": {
+              "member": "Project Powder Ports v1.0 (macOS)/Maps/Project Powder - Shangri-La.aipaths.txt",
+              "sha256": "43a3fd9b02d9d77584cacc86ccfee3732e3f2b11957ca9f7714d1e5d3dabd4f9",
+              "size": 290
+            },
+            "Maps/Project Powder - Shangri-La.asset": {
+              "member": "Project Powder Ports v1.0 (macOS)/Maps/Project Powder - Shangri-La.asset",
+              "sha256": "e6dbf02cf3a38e9fc79960f38c8fc392d997974a5d2d358a1956043d35e15f7c",
+              "size": 15314323
+            },
+            "Maps/Project Powder - Shangri-La.png": {
+              "member": "Project Powder Ports v1.0 (macOS)/Maps/Project Powder - Shangri-La.png",
+              "sha256": "9214978baac3f53436af3c8eb2acf783444713d84cfc825b23d4d5d73a6340d4",
+              "size": 403868
+            },
+            "Maps/Project Powder - Smallpox 1.aipaths.txt": {
+              "member": "Project Powder Ports v1.0 (macOS)/Maps/Project Powder - Smallpox 1.aipaths.txt",
+              "sha256": "f227502a8c95ef5d1f0605c82eeffb35917b40d2c73d82fd1682675511bd6d1f",
+              "size": 290
+            },
+            "Maps/Project Powder - Smallpox 1.asset": {
+              "member": "Project Powder Ports v1.0 (macOS)/Maps/Project Powder - Smallpox 1.asset",
+              "sha256": "90cf58d8e46ee6ad6cd506bd6a5bed094e44f3885479e4c1c8e563b149c9fa32",
+              "size": 8555568
+            },
+            "Maps/Project Powder - Smallpox 1.png": {
+              "member": "Project Powder Ports v1.0 (macOS)/Maps/Project Powder - Smallpox 1.png",
+              "sha256": "e74cccaf036e24ff49b4ac61eb33616193653836c85bf8ec722a0d05a9692509",
+              "size": 490030
+            },
+            "Maps/Project Powder - Smallpox 2.aipaths.txt": {
+              "member": "Project Powder Ports v1.0 (macOS)/Maps/Project Powder - Smallpox 2.aipaths.txt",
+              "sha256": "4acc6139bd3d42829c823d124dc5400f938ee8bdbc316f7c2ebba50d8e424085",
+              "size": 290
+            },
+            "Maps/Project Powder - Smallpox 2.asset": {
+              "member": "Project Powder Ports v1.0 (macOS)/Maps/Project Powder - Smallpox 2.asset",
+              "sha256": "277c63b5dd2045ba4f542241493c8981d7d62d1e077e4bf3646b35bad60e3a4b",
+              "size": 8452361
+            },
+            "Maps/Project Powder - Smallpox 2.png": {
+              "member": "Project Powder Ports v1.0 (macOS)/Maps/Project Powder - Smallpox 2.png",
+              "sha256": "d56bcd5173b2ecae5c15a62ed3eff726251c8676189b30a1e9d9ca7e98e3470d",
+              "size": 531551
+            },
+            "Maps/Project Powder - Smallpox 3.aipaths.txt": {
+              "member": "Project Powder Ports v1.0 (macOS)/Maps/Project Powder - Smallpox 3.aipaths.txt",
+              "sha256": "8c76230706299dd33cdb4f1a040e6534b121b6c998f85d72bfc78424d0722dfd",
+              "size": 290
+            },
+            "Maps/Project Powder - Smallpox 3.asset": {
+              "member": "Project Powder Ports v1.0 (macOS)/Maps/Project Powder - Smallpox 3.asset",
+              "sha256": "675fc699b8644a8763fbcabad2aa061bcea9c7d336f4672fb50e883955d2099b",
+              "size": 8332809
+            },
+            "Maps/Project Powder - Smallpox 3.png": {
+              "member": "Project Powder Ports v1.0 (macOS)/Maps/Project Powder - Smallpox 3.png",
+              "sha256": "f73ec353221f5b2eb8403d6f901d3cc67c0733aa8cf7cacf4becbadcb2835402",
+              "size": 441117
+            },
+            "Maps/Project Powder - Smallpox Mountain.aipaths.txt": {
+              "member": "Project Powder Ports v1.0 (macOS)/Maps/Project Powder - Smallpox Mountain.aipaths.txt",
+              "sha256": "1340dc51c5cfb6cea183a392088cb48073d2a7c4085ec8b2e02604ae40095f58",
+              "size": 319
+            },
+            "Maps/Project Powder - Smallpox Mountain.asset": {
+              "member": "Project Powder Ports v1.0 (macOS)/Maps/Project Powder - Smallpox Mountain.asset",
+              "sha256": "b80640a2cc8a3515c6d7b33075273dfc02ba64bd2e59331cf71ac28de3379ec9",
+              "size": 18011390
+            },
+            "Maps/Project Powder - Smallpox Mountain.png": {
+              "member": "Project Powder Ports v1.0 (macOS)/Maps/Project Powder - Smallpox Mountain.png",
+              "sha256": "68b653f0099370c8bb53b49cdf0f61a20a7cac0dca25526cb7a24d040a7601a2",
+              "size": 544427
+            },
+            "Maps/Project Powder - The Giant Ruin.aipaths.txt": {
+              "member": "Project Powder Ports v1.0 (macOS)/Maps/Project Powder - The Giant Ruin.aipaths.txt",
+              "sha256": "4697a764e87c99d6b65d48f3a19be9152cd94465a0e1d075d8b4967a5e4ea828",
+              "size": 298
+            },
+            "Maps/Project Powder - The Giant Ruin.asset": {
+              "member": "Project Powder Ports v1.0 (macOS)/Maps/Project Powder - The Giant Ruin.asset",
+              "sha256": "fa8fd08a5a0f9a70e0f928e4b0fc762ae58fd6ff7292b42bc6588fa8ad391bb0",
+              "size": 15631157
+            },
+            "Maps/Project Powder - The Giant Ruin.png": {
+              "member": "Project Powder Ports v1.0 (macOS)/Maps/Project Powder - The Giant Ruin.png",
+              "sha256": "d1664ab4af81bb0b0fedc593badde8ee915150a08520e371d28ca49ecaba90d9",
+              "size": 495027
+            }
+          }
+        }
+      }
+    },
+    {
       "id": "level-hook",
       "name": "Level Hook",
       "kind": "framework",
@@ -10590,5 +10946,5 @@
       }
     }
   ],
-  "updated": "2026-12-19T16:14:20+00:00"
+  "updated": "2026-12-19T16:40:04+00:00"
 }
