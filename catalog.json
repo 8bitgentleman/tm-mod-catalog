@@ -3975,7 +3975,7 @@
       "author": "8bitgentleman",
       "version": "1.0",
       "description": "Courses from Project Powder (Riding Star / SnowBound Online), the Korean PC snowboard MMO.",
-      "thumb": null,
+      "thumb": "thumbs/powder-ports.png",
       "video": null,
       "requires": {
         "level-hook": ">=2.23.0"
