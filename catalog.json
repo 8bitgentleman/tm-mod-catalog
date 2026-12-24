@@ -4668,7 +4668,7 @@
       "kind": "framework",
       "status": "stable",
       "author": "8bitgentleman",
-      "version": "2.23.0",
+      "version": "2.23.1",
       "description": "Loads custom maps. Every map pack needs it.",
       "thumb": null,
       "video": null,
@@ -4676,23 +4676,23 @@
         "TrickyMaddnessLevelHook.cfg"
       ],
       "requires": {},
-      "tested_tm_build": "27484041",
+      "tested_tm_build": "27655088",
       "builds": {
         "any": {
           "source": "custom-maps",
           "path": "_INSTALL THIS FIRST CHECK FOR NEW VERSIONS - Tricky Madness Level Hook",
-          "file": "Tricky Madness Level Hook v2.23.0 - Tricky Madness Mod.zip",
-          "size": 138692,
-          "sha256": "e32aecb2ae80ca2510c5c05ba145b591902d88a6117622e03f8363f9fde96512",
+          "file": "Tricky Madness Level Hook v2.23.1 - Tricky Madness Mod.zip",
+          "size": 139079,
+          "sha256": "0170b50728ad8e54d633f4b55a3ff63d5ba9841c9cb50d1891017aaced3e3bb5",
           "files": {
             "BepInEx/plugins/TrickyMaddnessLevelHook.dll": {
-              "member": "Tricky Madness Level Hook v2.23.0 - Tricky Madness Mod/BepInEx/plugins/TrickyMaddnessLevelHook.dll",
-              "sha256": "d6af77deaf27dff30d3c3943b3cc628366c17cce3660ea9e991686b202f54d81",
-              "size": 302080,
+              "member": "Tricky Madness Level Hook v2.23.1 - Tricky Madness Mod/BepInEx/plugins/TrickyMaddnessLevelHook.dll",
+              "sha256": "6e08eb6dc8ec1b388b31647648dad4cc12c85c2d9bfe41f3a99f2157fa6ca021",
+              "size": 302592,
               "exec": true
             },
             "BepInEx/plugins/TrickyMaddnessLevelMaker.dll": {
-              "member": "Tricky Madness Level Hook v2.23.0 - Tricky Madness Mod/BepInEx/plugins/TrickyMaddnessLevelMaker.dll",
+              "member": "Tricky Madness Level Hook v2.23.1 - Tricky Madness Mod/BepInEx/plugins/TrickyMaddnessLevelMaker.dll",
               "sha256": "a608245c33c9183f0c68325ea9a2d8b15e916d0ef5a43c02af417c47e0eeb5d5",
               "size": 14848
             }
@@ -11285,5 +11285,5 @@
       }
     }
   ],
-  "updated": "2026-12-19T16:40:13+00:00"
+  "updated": "2026-12-24T19:51:49+00:00"
 }
