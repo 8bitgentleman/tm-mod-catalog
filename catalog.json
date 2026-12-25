@@ -810,6 +810,375 @@
               "size": 972439
             }
           }
+        },
+        "windows": {
+          "source": "custom-maps",
+          "path": "SSX 3 Ports",
+          "file": "SSX 3 Ports v2.1 (Windows).zip",
+          "size": 651071604,
+          "sha256": "b34f7afbda0e58fdfbe9f8a2f8c4eef57d97be1778815daa146fa8242312f2db",
+          "files": {
+            "Maps/SSX3 - Peak 1 Crow's Nest (Big Air).aipaths.txt": {
+              "member": "SSX 3 Ports v2.1 (Windows)/Maps/SSX3 - Peak 1 Crow's Nest (Big Air).aipaths.txt",
+              "sha256": "5bc4b9f0b8a9ff2af0ad479beb208c2ca02a10c64185d6a3ffe2cdf63040d404",
+              "size": 10048
+            },
+            "Maps/SSX3 - Peak 1 Crow's Nest (Big Air).asset": {
+              "member": "SSX 3 Ports v2.1 (Windows)/Maps/SSX3 - Peak 1 Crow's Nest (Big Air).asset",
+              "sha256": "1830a268edf256dcb72e9be38efc9e973f59888f6e1dda2e0ae8091dce5d87cc",
+              "size": 28462215
+            },
+            "Maps/SSX3 - Peak 1 Crow's Nest (Big Air).painter.txt": {
+              "member": "SSX 3 Ports v2.1 (Windows)/Maps/SSX3 - Peak 1 Crow's Nest (Big Air).painter.txt",
+              "sha256": "2e8a6cb08f8db1da426056ba89bd4bacf8180d9c1bb2b27e3dd69e060c220848",
+              "size": 11442
+            },
+            "Maps/SSX3 - Peak 1 Crow's Nest (Big Air).png": {
+              "member": "SSX 3 Ports v2.1 (Windows)/Maps/SSX3 - Peak 1 Crow's Nest (Big Air).png",
+              "sha256": "3f1987a5ff8f6587d5ea8aa1ed9cd000209965675a07bf0d092ef58a37c2a6b8",
+              "size": 909789
+            },
+            "Maps/SSX3 - Peak 1 Happiness (Backcountry).aipaths.txt": {
+              "member": "SSX 3 Ports v2.1 (Windows)/Maps/SSX3 - Peak 1 Happiness (Backcountry).aipaths.txt",
+              "sha256": "6e0c62c63a59fef5bc757e395e19f2a68ac8d6d4db517c847f719e3edbaab126",
+              "size": 61199
+            },
+            "Maps/SSX3 - Peak 1 Happiness (Backcountry).asset": {
+              "member": "SSX 3 Ports v2.1 (Windows)/Maps/SSX3 - Peak 1 Happiness (Backcountry).asset",
+              "sha256": "fb24338231ec6d9bbaff5c709f4ddc8de32fdfc59c286d7adb3988cd6d8482e3",
+              "size": 34229821
+            },
+            "Maps/SSX3 - Peak 1 Happiness (Backcountry).painter.txt": {
+              "member": "SSX 3 Ports v2.1 (Windows)/Maps/SSX3 - Peak 1 Happiness (Backcountry).painter.txt",
+              "sha256": "6361c0694e0af1b39423edcc2f48a85cbd174628e803b57fbed512e4bca3960d",
+              "size": 44283
+            },
+            "Maps/SSX3 - Peak 1 Happiness (Backcountry).png": {
+              "member": "SSX 3 Ports v2.1 (Windows)/Maps/SSX3 - Peak 1 Happiness (Backcountry).png",
+              "sha256": "114efd0ce356a490ece974bbbea86ef0390730e33e914157c28e206ac717b9fc",
+              "size": 930037
+            },
+            "Maps/SSX3 - Peak 1 Metro-City.aipaths.txt": {
+              "member": "SSX 3 Ports v2.1 (Windows)/Maps/SSX3 - Peak 1 Metro-City.aipaths.txt",
+              "sha256": "77a1420f6b5895e3bdcaf74ea6d303936f48f2f6321d5d240709f909ba3fdb8d",
+              "size": 93454
+            },
+            "Maps/SSX3 - Peak 1 Metro-City.asset": {
+              "member": "SSX 3 Ports v2.1 (Windows)/Maps/SSX3 - Peak 1 Metro-City.asset",
+              "sha256": "8b021196f5f4c75ca2b9fc8319335d866f309c428c489204d300aac5259f25f0",
+              "size": 24420538
+            },
+            "Maps/SSX3 - Peak 1 Metro-City.painter.txt": {
+              "member": "SSX 3 Ports v2.1 (Windows)/Maps/SSX3 - Peak 1 Metro-City.painter.txt",
+              "sha256": "31cb6d7ed8fd71ccaddb5a396b4406843c36d713fd45416bd0430ca62ef80ef8",
+              "size": 8695
+            },
+            "Maps/SSX3 - Peak 1 Metro-City.png": {
+              "member": "SSX 3 Ports v2.1 (Windows)/Maps/SSX3 - Peak 1 Metro-City.png",
+              "sha256": "2a4a166acdc5d0cb120bbff9eef88c6f2cdc6e48e478654e50b4a92f994fd26d",
+              "size": 789608
+            },
+            "Maps/SSX3 - Peak 1 R&B (Slopestyle).aipaths.txt": {
+              "member": "SSX 3 Ports v2.1 (Windows)/Maps/SSX3 - Peak 1 R&B (Slopestyle).aipaths.txt",
+              "sha256": "987dfbd70797b88b8b01994115942acac0bf6fb06019408555159c12b1d347f3",
+              "size": 97023
+            },
+            "Maps/SSX3 - Peak 1 R&B (Slopestyle).asset": {
+              "member": "SSX 3 Ports v2.1 (Windows)/Maps/SSX3 - Peak 1 R&B (Slopestyle).asset",
+              "sha256": "81ef84f0d8616d862a21e101d886f39e54ad43ec520e7388e68abb21aff734cc",
+              "size": 31052403
+            },
+            "Maps/SSX3 - Peak 1 R&B (Slopestyle).painter.txt": {
+              "member": "SSX 3 Ports v2.1 (Windows)/Maps/SSX3 - Peak 1 R&B (Slopestyle).painter.txt",
+              "sha256": "6c09d762be7ce6163c28c0e0e5a070ca528a87d2a060fd2bcf267713b775ea81",
+              "size": 63306
+            },
+            "Maps/SSX3 - Peak 1 R&B (Slopestyle).png": {
+              "member": "SSX 3 Ports v2.1 (Windows)/Maps/SSX3 - Peak 1 R&B (Slopestyle).png",
+              "sha256": "68fcb1146e3367831c0b5b1b38968c23ccef0eae1375fe98f3a31e5f119dce01",
+              "size": 786705
+            },
+            "Maps/SSX3 - Peak 1 Snow Jam.aipaths.txt": {
+              "member": "SSX 3 Ports v2.1 (Windows)/Maps/SSX3 - Peak 1 Snow Jam.aipaths.txt",
+              "sha256": "a6075aee654a2202441f77e60dd1121cd26eef50ccb387c956c90456704ed171",
+              "size": 97318
+            },
+            "Maps/SSX3 - Peak 1 Snow Jam.asset": {
+              "member": "SSX 3 Ports v2.1 (Windows)/Maps/SSX3 - Peak 1 Snow Jam.asset",
+              "sha256": "1eeac5da37a03a04e458712b86d22b391e0699c571fff4c0a9b003b09ca195aa",
+              "size": 29505384
+            },
+            "Maps/SSX3 - Peak 1 Snow Jam.painter.txt": {
+              "member": "SSX 3 Ports v2.1 (Windows)/Maps/SSX3 - Peak 1 Snow Jam.painter.txt",
+              "sha256": "4c01ff082a5d8b907054dd56b71d221bfc87be09a688fea6a4f423edaeea8fe3",
+              "size": 20921
+            },
+            "Maps/SSX3 - Peak 1 Snow Jam.png": {
+              "member": "SSX 3 Ports v2.1 (Windows)/Maps/SSX3 - Peak 1 Snow Jam.png",
+              "sha256": "fa3461a7741e7a2ecb467c5c0e71f7c1a637fc58ad6592571080bd6c03fefc6f",
+              "size": 894431
+            },
+            "Maps/SSX3 - Peak 1 The Junction (Super Pipe).aipaths.txt": {
+              "member": "SSX 3 Ports v2.1 (Windows)/Maps/SSX3 - Peak 1 The Junction (Super Pipe).aipaths.txt",
+              "sha256": "eac690945964795bf06db4e637d67255fb19345164be023858fe390f6df9157f",
+              "size": 4845
+            },
+            "Maps/SSX3 - Peak 1 The Junction (Super Pipe).asset": {
+              "member": "SSX 3 Ports v2.1 (Windows)/Maps/SSX3 - Peak 1 The Junction (Super Pipe).asset",
+              "sha256": "ea60c97bd17450656021786ae6910f8c2a0ae1d443488a83b8d1f5c6c58bcc00",
+              "size": 19207482
+            },
+            "Maps/SSX3 - Peak 1 The Junction (Super Pipe).painter.txt": {
+              "member": "SSX 3 Ports v2.1 (Windows)/Maps/SSX3 - Peak 1 The Junction (Super Pipe).painter.txt",
+              "sha256": "2b4771d2bbf95aaa9acfabe6d5b5101eff3ed0b1de8514e342e935cefa064cf2",
+              "size": 22082
+            },
+            "Maps/SSX3 - Peak 1 The Junction (Super Pipe).png": {
+              "member": "SSX 3 Ports v2.1 (Windows)/Maps/SSX3 - Peak 1 The Junction (Super Pipe).png",
+              "sha256": "5aba3a8dc30818f0a08e54d96fa3498c42016ee6ddfc30b8a97e3199f753bb4a",
+              "size": 973201
+            },
+            "Maps/SSX3 - Peak 2 Intimidator.aipaths.txt": {
+              "member": "SSX 3 Ports v2.1 (Windows)/Maps/SSX3 - Peak 2 Intimidator.aipaths.txt",
+              "sha256": "ea21c1680764b49080d64990828b489ce61973521d123a7b9473584824c86a54",
+              "size": 128031
+            },
+            "Maps/SSX3 - Peak 2 Intimidator.asset": {
+              "member": "SSX 3 Ports v2.1 (Windows)/Maps/SSX3 - Peak 2 Intimidator.asset",
+              "sha256": "9fd26b2fac9973962abb6507ec24850f8d732d1e1e7888c9abc455eb7157382d",
+              "size": 37964877
+            },
+            "Maps/SSX3 - Peak 2 Intimidator.painter.txt": {
+              "member": "SSX 3 Ports v2.1 (Windows)/Maps/SSX3 - Peak 2 Intimidator.painter.txt",
+              "sha256": "f9ebe5ccc459a27cd9a693448d54de146f9691781809258d074e5258655df2e7",
+              "size": 12970
+            },
+            "Maps/SSX3 - Peak 2 Intimidator.png": {
+              "member": "SSX 3 Ports v2.1 (Windows)/Maps/SSX3 - Peak 2 Intimidator.png",
+              "sha256": "c04cd0b7b1646ff87236e729915474fba39b4f5851e35004cec0d1a0e5e38abe",
+              "size": 914549
+            },
+            "Maps/SSX3 - Peak 2 Launch Time (Big Air).aipaths.txt": {
+              "member": "SSX 3 Ports v2.1 (Windows)/Maps/SSX3 - Peak 2 Launch Time (Big Air).aipaths.txt",
+              "sha256": "7f8adf28b02607d854c0290d689d0e6ee6db8415cd06a97ea455a32c33b0414e",
+              "size": 9328
+            },
+            "Maps/SSX3 - Peak 2 Launch Time (Big Air).asset": {
+              "member": "SSX 3 Ports v2.1 (Windows)/Maps/SSX3 - Peak 2 Launch Time (Big Air).asset",
+              "sha256": "48879e6e032c251c73dc29390047ecc744cfb47d2abeaf79fe2beb9bb25dd5f4",
+              "size": 22643183
+            },
+            "Maps/SSX3 - Peak 2 Launch Time (Big Air).painter.txt": {
+              "member": "SSX 3 Ports v2.1 (Windows)/Maps/SSX3 - Peak 2 Launch Time (Big Air).painter.txt",
+              "sha256": "e282b3fa419ad63de1f47758e19821f6d32e2396e309e9e29fd81a74a6e77e16",
+              "size": 44695
+            },
+            "Maps/SSX3 - Peak 2 Launch Time (Big Air).png": {
+              "member": "SSX 3 Ports v2.1 (Windows)/Maps/SSX3 - Peak 2 Launch Time (Big Air).png",
+              "sha256": "9181cfd3a8f5da7a29e6220c5562ce797567e09b5603d426d27597cb508860d5",
+              "size": 954191
+            },
+            "Maps/SSX3 - Peak 2 Ruthless (Backcountry).aipaths.txt": {
+              "member": "SSX 3 Ports v2.1 (Windows)/Maps/SSX3 - Peak 2 Ruthless (Backcountry).aipaths.txt",
+              "sha256": "a0f0794e2b6aff115018eb37e81239540d378b5cc64be10f223aff2f1d189288",
+              "size": 55408
+            },
+            "Maps/SSX3 - Peak 2 Ruthless (Backcountry).asset": {
+              "member": "SSX 3 Ports v2.1 (Windows)/Maps/SSX3 - Peak 2 Ruthless (Backcountry).asset",
+              "sha256": "98413528dd1e6c7cc70411cb9fc12f286938c80a3e2bb959e24f7595f0e5162c",
+              "size": 28058046
+            },
+            "Maps/SSX3 - Peak 2 Ruthless (Backcountry).painter.txt": {
+              "member": "SSX 3 Ports v2.1 (Windows)/Maps/SSX3 - Peak 2 Ruthless (Backcountry).painter.txt",
+              "sha256": "bf4198262bb1d4cdc974315e83a3788278f18eb0fd931e8d82c943aff98e5b3a",
+              "size": 143866
+            },
+            "Maps/SSX3 - Peak 2 Ruthless (Backcountry).png": {
+              "member": "SSX 3 Ports v2.1 (Windows)/Maps/SSX3 - Peak 2 Ruthless (Backcountry).png",
+              "sha256": "359587527f36d953aa849f6b4d572e992924f81b187e77a635dfc03932d938db",
+              "size": 941250
+            },
+            "Maps/SSX3 - Peak 2 Ruthless Ridge.aipaths.txt": {
+              "member": "SSX 3 Ports v2.1 (Windows)/Maps/SSX3 - Peak 2 Ruthless Ridge.aipaths.txt",
+              "sha256": "768b8fa19369d807e0b5485ff866f627ecc38e78541198613a96cd6567284876",
+              "size": 121966
+            },
+            "Maps/SSX3 - Peak 2 Ruthless Ridge.asset": {
+              "member": "SSX 3 Ports v2.1 (Windows)/Maps/SSX3 - Peak 2 Ruthless Ridge.asset",
+              "sha256": "182577f76633980b87d3d15ff81dcac94fd6659397f771b5727d7569bf040750",
+              "size": 32800596
+            },
+            "Maps/SSX3 - Peak 2 Ruthless Ridge.painter.txt": {
+              "member": "SSX 3 Ports v2.1 (Windows)/Maps/SSX3 - Peak 2 Ruthless Ridge.painter.txt",
+              "sha256": "542df9f456b792962b00af15a45050d7c55a107c87461b03815cfa1f6c5b5347",
+              "size": 4657
+            },
+            "Maps/SSX3 - Peak 2 Ruthless Ridge.png": {
+              "member": "SSX 3 Ports v2.1 (Windows)/Maps/SSX3 - Peak 2 Ruthless Ridge.png",
+              "sha256": "bf90b751dc621e481364e11560590921cf0dd0acaf91ea95ef4413ca4fb39d48",
+              "size": 882928
+            },
+            "Maps/SSX3 - Peak 2 Schizophrenia (Super Pipe).aipaths.txt": {
+              "member": "SSX 3 Ports v2.1 (Windows)/Maps/SSX3 - Peak 2 Schizophrenia (Super Pipe).aipaths.txt",
+              "sha256": "6a10d04e047681c6611d7a970409e312d411e613a46bf871b667a12783851663",
+              "size": 6198
+            },
+            "Maps/SSX3 - Peak 2 Schizophrenia (Super Pipe).asset": {
+              "member": "SSX 3 Ports v2.1 (Windows)/Maps/SSX3 - Peak 2 Schizophrenia (Super Pipe).asset",
+              "sha256": "7a2c10bf793646bc200cfca1db15213ae7123db570e41b0a91a0f73589625f42",
+              "size": 20309054
+            },
+            "Maps/SSX3 - Peak 2 Schizophrenia (Super Pipe).painter.txt": {
+              "member": "SSX 3 Ports v2.1 (Windows)/Maps/SSX3 - Peak 2 Schizophrenia (Super Pipe).painter.txt",
+              "sha256": "4ebd4aaf23fe45f1579c638dbd08acbcf21a83a396147b02dd168e17f73e6dbf",
+              "size": 27472
+            },
+            "Maps/SSX3 - Peak 2 Schizophrenia (Super Pipe).png": {
+              "member": "SSX 3 Ports v2.1 (Windows)/Maps/SSX3 - Peak 2 Schizophrenia (Super Pipe).png",
+              "sha256": "75831805814db101f502a2e1d977ae60200ee843db3123ab585efe0c54602fc0",
+              "size": 1018753
+            },
+            "Maps/SSX3 - Peak 2 Style Mile (Slopestyle).aipaths.txt": {
+              "member": "SSX 3 Ports v2.1 (Windows)/Maps/SSX3 - Peak 2 Style Mile (Slopestyle).aipaths.txt",
+              "sha256": "bcbe71024df318542ce5e1760af9a46e0fdfc90694a726c2eb6d5d9ac47fecf6",
+              "size": 87169
+            },
+            "Maps/SSX3 - Peak 2 Style Mile (Slopestyle).asset": {
+              "member": "SSX 3 Ports v2.1 (Windows)/Maps/SSX3 - Peak 2 Style Mile (Slopestyle).asset",
+              "sha256": "db723a9422d47f951ee5502a45dc36e2c95f5d84da47170b2744167391bc5455",
+              "size": 31107201
+            },
+            "Maps/SSX3 - Peak 2 Style Mile (Slopestyle).painter.txt": {
+              "member": "SSX 3 Ports v2.1 (Windows)/Maps/SSX3 - Peak 2 Style Mile (Slopestyle).painter.txt",
+              "sha256": "46158bf33ede9438a4a8dcb743a1244ee55d5bbf0ee7ad56abdfe678d349a900",
+              "size": 67114
+            },
+            "Maps/SSX3 - Peak 2 Style Mile (Slopestyle).png": {
+              "member": "SSX 3 Ports v2.1 (Windows)/Maps/SSX3 - Peak 2 Style Mile (Slopestyle).png",
+              "sha256": "46711b19c5628bc785994ae38056519c0c2555f248f41bc11a2b6a938e2ad132",
+              "size": 974387
+            },
+            "Maps/SSX3 - Peak 3 Gravitude.aipaths.txt": {
+              "member": "SSX 3 Ports v2.1 (Windows)/Maps/SSX3 - Peak 3 Gravitude.aipaths.txt",
+              "sha256": "883032061aba8409f8e381d36c36eea2443b6bab67c8588d794e3d915bae7839",
+              "size": 105425
+            },
+            "Maps/SSX3 - Peak 3 Gravitude.asset": {
+              "member": "SSX 3 Ports v2.1 (Windows)/Maps/SSX3 - Peak 3 Gravitude.asset",
+              "sha256": "8f3b4c87ecd692d322e5dc914cf3efff3b913b81b5df6477b665f019d9ddf1aa",
+              "size": 29235834
+            },
+            "Maps/SSX3 - Peak 3 Gravitude.painter.txt": {
+              "member": "SSX 3 Ports v2.1 (Windows)/Maps/SSX3 - Peak 3 Gravitude.painter.txt",
+              "sha256": "6d2372217c9dbaa772a5d85d0997ecc4e10eaee62915e1ab414f32edc0a8b0e3",
+              "size": 10516
+            },
+            "Maps/SSX3 - Peak 3 Gravitude.png": {
+              "member": "SSX 3 Ports v2.1 (Windows)/Maps/SSX3 - Peak 3 Gravitude.png",
+              "sha256": "5f8bddaa08c03eb0d70a11ccd41018f42f107c46621715b5c1573b6dfb7fbb38",
+              "size": 777839
+            },
+            "Maps/SSX3 - Peak 3 Kick Doubt (Slopestyle).aipaths.txt": {
+              "member": "SSX 3 Ports v2.1 (Windows)/Maps/SSX3 - Peak 3 Kick Doubt (Slopestyle).aipaths.txt",
+              "sha256": "0a8d73af2a871f8688cc86a05917ea71da9709085bf185e0c1baf6e04441b4b7",
+              "size": 88220
+            },
+            "Maps/SSX3 - Peak 3 Kick Doubt (Slopestyle).asset": {
+              "member": "SSX 3 Ports v2.1 (Windows)/Maps/SSX3 - Peak 3 Kick Doubt (Slopestyle).asset",
+              "sha256": "92f18302c042dafb24a480f0f1d225608c019adeace399e2d5ff2937eb834485",
+              "size": 30311105
+            },
+            "Maps/SSX3 - Peak 3 Kick Doubt (Slopestyle).painter.txt": {
+              "member": "SSX 3 Ports v2.1 (Windows)/Maps/SSX3 - Peak 3 Kick Doubt (Slopestyle).painter.txt",
+              "sha256": "c748db385fb4bb7be92b7d1b1a5c6b44fcce03ebd8c1fb4bdcb0edfbde18af76",
+              "size": 26474
+            },
+            "Maps/SSX3 - Peak 3 Kick Doubt (Slopestyle).png": {
+              "member": "SSX 3 Ports v2.1 (Windows)/Maps/SSX3 - Peak 3 Kick Doubt (Slopestyle).png",
+              "sha256": "281d37df6068c2604c725a1446d0345df5fc6489782ef20d80b505da84a0307e",
+              "size": 872485
+            },
+            "Maps/SSX3 - Peak 3 Much-2-Much (Big Air).aipaths.txt": {
+              "member": "SSX 3 Ports v2.1 (Windows)/Maps/SSX3 - Peak 3 Much-2-Much (Big Air).aipaths.txt",
+              "sha256": "5d09e9cb2754e1ff9890cdbef3fa7ac1efb3e1473b508edc83f90de73c2af3cd",
+              "size": 7083
+            },
+            "Maps/SSX3 - Peak 3 Much-2-Much (Big Air).asset": {
+              "member": "SSX 3 Ports v2.1 (Windows)/Maps/SSX3 - Peak 3 Much-2-Much (Big Air).asset",
+              "sha256": "86ec8e9f0051c68ace38805c1366c283f7de86ce8b328a49a862fd0aa6ee52ff",
+              "size": 26632732
+            },
+            "Maps/SSX3 - Peak 3 Much-2-Much (Big Air).painter.txt": {
+              "member": "SSX 3 Ports v2.1 (Windows)/Maps/SSX3 - Peak 3 Much-2-Much (Big Air).painter.txt",
+              "sha256": "36ac0add5475e9503fedea5bf7087253576009e3fce733263b4d0dc8c77a19a9",
+              "size": 34465
+            },
+            "Maps/SSX3 - Peak 3 Much-2-Much (Big Air).png": {
+              "member": "SSX 3 Ports v2.1 (Windows)/Maps/SSX3 - Peak 3 Much-2-Much (Big Air).png",
+              "sha256": "59241cddf03f27df2f279fb948e1764c015edf12844c27f71f75e6dee1d82cf9",
+              "size": 838298
+            },
+            "Maps/SSX3 - Peak 3 Perpendiculous (Super Pipe).aipaths.txt": {
+              "member": "SSX 3 Ports v2.1 (Windows)/Maps/SSX3 - Peak 3 Perpendiculous (Super Pipe).aipaths.txt",
+              "sha256": "bb050a6e190290c8693af4e77fe415419e7b1d3f67c780f5e2034c3447c67af2",
+              "size": 4235
+            },
+            "Maps/SSX3 - Peak 3 Perpendiculous (Super Pipe).asset": {
+              "member": "SSX 3 Ports v2.1 (Windows)/Maps/SSX3 - Peak 3 Perpendiculous (Super Pipe).asset",
+              "sha256": "a270298643c321c1e1c1210d91bf70c7bee94d203360464764fd46a6a41906a1",
+              "size": 15697587
+            },
+            "Maps/SSX3 - Peak 3 Perpendiculous (Super Pipe).painter.txt": {
+              "member": "SSX 3 Ports v2.1 (Windows)/Maps/SSX3 - Peak 3 Perpendiculous (Super Pipe).painter.txt",
+              "sha256": "c8ab1171463fa97e81607b01326db72f35fb10676c071a64f5e5105427f18157",
+              "size": 19304
+            },
+            "Maps/SSX3 - Peak 3 Perpendiculous (Super Pipe).png": {
+              "member": "SSX 3 Ports v2.1 (Windows)/Maps/SSX3 - Peak 3 Perpendiculous (Super Pipe).png",
+              "sha256": "6002aba45a6c3170d78869cd72a03c8d98943a2aeddf377c2523e45df2254071",
+              "size": 889927
+            },
+            "Maps/SSX3 - Peak 3 The Throne (Backcountry).aipaths.txt": {
+              "member": "SSX 3 Ports v2.1 (Windows)/Maps/SSX3 - Peak 3 The Throne (Backcountry).aipaths.txt",
+              "sha256": "6ebc1d5a804e9562f4e81eaf4079524a1f13b10a3930213e0ada7e854bfa0eb4",
+              "size": 49321
+            },
+            "Maps/SSX3 - Peak 3 The Throne (Backcountry).asset": {
+              "member": "SSX 3 Ports v2.1 (Windows)/Maps/SSX3 - Peak 3 The Throne (Backcountry).asset",
+              "sha256": "790acfc348f0d9cf08af6fef3b037b640beda7c778e21f72d6df0325fc0eb3d1",
+              "size": 29887131
+            },
+            "Maps/SSX3 - Peak 3 The Throne (Backcountry).painter.txt": {
+              "member": "SSX 3 Ports v2.1 (Windows)/Maps/SSX3 - Peak 3 The Throne (Backcountry).painter.txt",
+              "sha256": "abd4194580ca330fbef85368bb827493e5c67c710b8402fb04bb264201e0f870",
+              "size": 51766
+            },
+            "Maps/SSX3 - Peak 3 The Throne (Backcountry).png": {
+              "member": "SSX 3 Ports v2.1 (Windows)/Maps/SSX3 - Peak 3 The Throne (Backcountry).png",
+              "sha256": "2a165c9c8ebf268e08b8fd1423818f27df029514d85848d83cc88d0de1c54a0e",
+              "size": 821638
+            },
+            "Maps/SSX3 - Peak to Valley Race.aipaths.txt": {
+              "member": "SSX 3 Ports v2.1 (Windows)/Maps/SSX3 - Peak to Valley Race.aipaths.txt",
+              "sha256": "3068e299ae44d5b63e1725fec48ac36b9d3d69b9b3603260fba3ee32d0ae15f1",
+              "size": 642669
+            },
+            "Maps/SSX3 - Peak to Valley Race.asset": {
+              "member": "SSX 3 Ports v2.1 (Windows)/Maps/SSX3 - Peak to Valley Race.asset",
+              "sha256": "bd23ca14ce230745168880b3b7ce321fd2c25e06b580b69ff7d4224c42b9a9b2",
+              "size": 162354282
+            },
+            "Maps/SSX3 - Peak to Valley Race.painter.txt": {
+              "member": "SSX 3 Ports v2.1 (Windows)/Maps/SSX3 - Peak to Valley Race.painter.txt",
+              "sha256": "761a7ff155d3f8c67e3e2d8b7fa1819213626658fd59d03454562d1b4820a68c",
+              "size": 2063862
+            },
+            "Maps/SSX3 - Peak to Valley Race.png": {
+              "member": "SSX 3 Ports v2.1 (Windows)/Maps/SSX3 - Peak to Valley Race.png",
+              "sha256": "97cdf52afdb323cc506a490e5ac8fc4f285a9c797ca99442d28ade501eccdf8f",
+              "size": 972439
+            }
+          }
         }
       }
     },
@@ -10916,5 +11285,5 @@
       }
     }
   ],
-  "updated": "2026-12-25T03:50:22+00:00"
+  "updated": "2026-12-25T03:51:36+00:00"
 }
